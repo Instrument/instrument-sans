@@ -1,22 +1,15 @@
 {
+color = 6;
 glyphname = exclamdown;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
-closed = 1;
-nodes = (
-(154,-205,l),
-(142,311,l),
-(90,311,l),
-(78,-205,l)
-);
-},
-{
+alignment = 1;
 angle = 180;
-pos = (222,510);
-ref = period;
+pos = (231,510);
+ref = exclam;
 }
 );
 width = 231;
@@ -25,18 +18,10 @@ width = 231;
 layerId = m002;
 shapes = (
 {
-closed = 1;
-nodes = (
-(179,-205,l),
-(167,300,l),
-(105,300,l),
-(93,-205,l)
-);
-},
-{
+alignment = 1;
 angle = 180;
-pos = (264,510);
-ref = period;
+pos = (273,510);
+ref = exclam;
 }
 );
 width = 273;
@@ -45,18 +30,10 @@ width = 273;
 layerId = m003;
 shapes = (
 {
-closed = 1;
-nodes = (
-(207,-203,l),
-(185,256,l),
-(73,256,l),
-(51,-203,l)
-);
-},
-{
+alignment = 1;
 angle = 180;
-pos = (250,510);
-ref = period;
+pos = (258,510);
+ref = exclam;
 }
 );
 width = 258;
@@ -65,21 +42,61 @@ width = 258;
 layerId = m004;
 shapes = (
 {
-closed = 1;
-nodes = (
-(236,-205,l),
-(214,236,l),
-(92,236,l),
-(70,-205,l)
-);
-},
-{
+alignment = 1;
 angle = 180;
-pos = (296,510);
-ref = period;
+pos = (306,510);
+ref = exclam;
 }
 );
 width = 306;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 1;
+angle = 180;
+pos = (306,510);
+ref = exclam;
+}
+);
+width = 306;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 1;
+angle = 180;
+pos = (273,510);
+ref = exclam;
+}
+);
+width = 273;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 1;
+angle = 180;
+pos = (258,510);
+ref = exclam;
+}
+);
+width = 258;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 1;
+angle = 180;
+pos = (231,510);
+ref = exclam;
+}
+);
+width = 231;
 }
 );
 metricLeft = "=|exclam";

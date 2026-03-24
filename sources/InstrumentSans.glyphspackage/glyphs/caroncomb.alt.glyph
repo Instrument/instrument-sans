@@ -1,4 +1,5 @@
 {
+color = 4;
 glyphname = caroncomb.alt;
 layers = (
 {
@@ -13,10 +14,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(100,503,l),
 (126,720,l),
 (60,720,l),
-(60,503,l),
-(100,503,l)
+(60,503,l)
 );
 }
 );
@@ -34,10 +35,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(110,503,l),
 (136,720,l),
 (60,720,l),
-(60,503,l),
-(110,503,l)
+(60,503,l)
 );
 }
 );
@@ -55,10 +56,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(150,483,l),
 (176,720,l),
 (60,720,l),
-(60,483,l),
-(150,483,l)
+(60,483,l)
 );
 }
 );
@@ -76,14 +77,174 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(160,483,l),
 (186,720,l),
 (60,720,l),
-(60,483,l),
-(160,483,l)
+(60,483,l)
 );
 }
 );
 width = 246;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+background = {
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(206,483,l),
+(279,720,l),
+(153,720,l),
+(106,483,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+closed = 1;
+nodes = (
+(206,483,l),
+(279,720,l),
+(153,720,l),
+(106,483,l)
+);
+}
+);
+width = 246;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+background = {
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(160,503,l),
+(229,720,l),
+(153,720,l),
+(110,503,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(160,503,l),
+(229,720,l),
+(153,720,l),
+(110,503,l)
+);
+}
+);
+width = 196;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+background = {
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(196,483,l),
+(269,720,l),
+(153,720,l),
+(106,483,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+closed = 1;
+nodes = (
+(196,483,l),
+(269,720,l),
+(153,720,l),
+(106,483,l)
+);
+}
+);
+width = 236;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+background = {
+anchors = (
+{
+name = _topright;
+pos = (153,720);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(150,503,l),
+(219,720,l),
+(153,720,l),
+(110,503,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(150,503,l),
+(219,720,l),
+(153,720,l),
+(110,503,l)
+);
+}
+);
+width = 186;
 }
 );
 userData = {

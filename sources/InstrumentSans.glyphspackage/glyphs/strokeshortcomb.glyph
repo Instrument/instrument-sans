@@ -1,0 +1,254 @@
+{
+color = 4;
+export = 0;
+glyphname = strokeshortcomb;
+layers = (
+{
+anchors = (
+{
+name = _center;
+pos = (209,619);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(307,595,l),
+(307,643,l),
+(40,643,l),
+(40,595,l)
+);
+}
+);
+width = 347;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (255,624);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(375,595,l),
+(375,653,l),
+(40,653,l),
+(40,595,l)
+);
+}
+);
+width = 415;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (234,625);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(347,578,l),
+(347,671,l),
+(40,671,l),
+(40,578,l)
+);
+}
+);
+width = 387;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (291,627);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,578,l),
+(426,676,l),
+(40,676,l),
+(40,578,l)
+);
+}
+);
+width = 466;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (365,627);
+}
+);
+background = {
+anchors = (
+{
+name = _center;
+pos = (365,627);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(491,578,l),
+(510,676,l),
+(124,676,l),
+(105,578,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+closed = 1;
+nodes = (
+(491,578,l),
+(510,676,l),
+(124,676,l),
+(105,578,l)
+);
+}
+);
+width = 466;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (329,624);
+}
+);
+background = {
+anchors = (
+{
+name = _center;
+pos = (329,624);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(443,595,l),
+(455,653,l),
+(120,653,l),
+(108,595,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(443,595,l),
+(455,653,l),
+(120,653,l),
+(108,595,l)
+);
+}
+);
+width = 415;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (308,625);
+}
+);
+background = {
+anchors = (
+{
+name = _center;
+pos = (308,625);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(412,578,l),
+(430,671,l),
+(123,671,l),
+(105,578,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+closed = 1;
+nodes = (
+(412,578,l),
+(430,671,l),
+(123,671,l),
+(105,578,l)
+);
+}
+);
+width = 387;
+},
+{
+anchors = (
+{
+name = _center;
+pos = (282,619);
+}
+);
+background = {
+anchors = (
+{
+name = _center;
+pos = (282,619);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(375,595,l),
+(385,643,l),
+(118,643,l),
+(108,595,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(375,595,l),
+(385,643,l),
+(118,643,l),
+(108,595,l)
+);
+}
+);
+width = 347;
+}
+);
+metricLeft = "=40";
+metricRight = "=40";
+unicode = 821;
+}

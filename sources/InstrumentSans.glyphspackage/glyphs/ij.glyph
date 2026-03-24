@@ -1,7 +1,8 @@
 {
+color = 6;
 glyphname = ij;
-kernLeft = KO_i;
-kernRight = KO_j;
+kernLeft = i;
+kernRight = j;
 layers = (
 {
 layerId = m01;
@@ -54,6 +55,58 @@ ref = j;
 }
 );
 width = 528;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = i;
+},
+{
+pos = (258,0);
+ref = j;
+}
+);
+width = 528;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = i;
+},
+{
+pos = (237,0);
+ref = j;
+}
+);
+width = 477;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = i;
+},
+{
+pos = (226,0);
+ref = j;
+}
+);
+width = 452;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = i;
+},
+{
+pos = (196,0);
+ref = j;
+}
+);
+width = 392;
 }
 );
 unicode = 307;

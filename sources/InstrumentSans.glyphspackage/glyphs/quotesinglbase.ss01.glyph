@@ -1,47 +1,95 @@
 {
-color = 0;
+color = 6;
 glyphname = quotesinglbase.ss01;
-kernRight = KO_quotedblbase;
+kernRight = quotedblbase;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
+alignment = 3;
 pos = (0,-634);
 ref = quoteright.ss01;
 }
 );
-width = 221;
+width = 213;
 },
 {
 layerId = m002;
 shapes = (
 {
-pos = (5,-634);
+alignment = 3;
+pos = (0,-634);
 ref = quoteright.ss01;
 }
 );
-width = 266;
+width = 255;
 },
 {
 layerId = m003;
 shapes = (
 {
-pos = (7,-634);
+alignment = 3;
+pos = (0,-634);
 ref = quoteright.ss01;
 }
 );
-width = 257;
+width = 242;
 },
 {
 layerId = m004;
 shapes = (
 {
-pos = (8,-634);
+alignment = 3;
+pos = (0,-634);
 ref = quoteright.ss01;
 }
 );
-width = 303;
+width = 285;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 3;
+pos = (-127,-634);
+ref = quoteright.ss01;
+}
+);
+width = 285;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 3;
+pos = (-127,-634);
+ref = quoteright.ss01;
+}
+);
+width = 255;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 3;
+pos = (-127,-634);
+ref = quoteright.ss01;
+}
+);
+width = 242;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 3;
+pos = (-127,-634);
+ref = quoteright.ss01;
+}
+);
+width = 213;
 }
 );
 metricLeft = quoteright;

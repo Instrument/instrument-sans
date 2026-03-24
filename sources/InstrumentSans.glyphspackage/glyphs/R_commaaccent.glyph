@@ -1,6 +1,7 @@
 {
+color = 6;
 glyphname = Rcommaaccent;
-kernRight = KO_R.ss05;
+kernRight = R.ss05;
 layers = (
 {
 layerId = m01;
@@ -53,6 +54,58 @@ ref = commaaccentcomb;
 }
 );
 width = 668;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = R;
+},
+{
+pos = (189,0);
+ref = commaaccentcomb;
+}
+);
+width = 668;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = R;
+},
+{
+pos = (210,0);
+ref = commaaccentcomb;
+}
+);
+width = 656;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = R;
+},
+{
+pos = (96,0);
+ref = commaaccentcomb;
+}
+);
+width = 468;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = R;
+},
+{
+pos = (104,0);
+ref = commaaccentcomb;
+}
+);
+width = 434;
 }
 );
 unicode = 342;

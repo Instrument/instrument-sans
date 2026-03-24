@@ -1,7 +1,8 @@
 {
+color = 4;
 glyphname = idotless;
-kernLeft = KO_idotless;
-kernRight = KO_u;
+kernLeft = idotless;
+kernRight = u;
 layers = (
 {
 anchors = (
@@ -118,6 +119,230 @@ nodes = (
 }
 );
 width = 270;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (84,0);
+},
+{
+name = ogonek;
+pos = (159,0);
+},
+{
+name = top;
+pos = (186,510);
+}
+);
+background = {
+anchors = (
+{
+name = bottom;
+pos = (84,0);
+},
+{
+name = ogonek;
+pos = (159,0);
+},
+{
+name = top;
+pos = (186,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(159,0,l),
+(261,510,l),
+(111,510,l),
+(9,0,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+closed = 1;
+nodes = (
+(159,0,l),
+(261,510,l),
+(111,510,l),
+(9,0,l)
+);
+}
+);
+width = 270;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (69,0);
+},
+{
+name = ogonek;
+pos = (109,0);
+},
+{
+name = top;
+pos = (171,510);
+}
+);
+background = {
+anchors = (
+{
+name = bottom;
+pos = (69,0);
+},
+{
+name = ogonek;
+pos = (109,0);
+},
+{
+name = top;
+pos = (171,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(109,0,l),
+(211,510,l),
+(131,510,l),
+(29,0,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(109,0,l),
+(211,510,l),
+(131,510,l),
+(29,0,l)
+);
+}
+);
+width = 240;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (62,0);
+},
+{
+name = ogonek;
+pos = (131,0);
+},
+{
+name = top;
+pos = (164,510);
+}
+);
+background = {
+anchors = (
+{
+name = bottom;
+pos = (62,0);
+},
+{
+name = ogonek;
+pos = (131,0);
+},
+{
+name = top;
+pos = (164,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(131,0,l),
+(233,510,l),
+(95,510,l),
+(-7,0,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+closed = 1;
+nodes = (
+(131,0,l),
+(233,510,l),
+(95,510,l),
+(-7,0,l)
+);
+}
+);
+width = 226;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (47,0);
+},
+{
+name = ogonek;
+pos = (81,0);
+},
+{
+name = top;
+pos = (149,510);
+}
+);
+background = {
+anchors = (
+{
+name = bottom;
+pos = (47,0);
+},
+{
+name = ogonek;
+pos = (81,0);
+},
+{
+name = top;
+pos = (149,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(81,0,l),
+(183,510,l),
+(115,510,l),
+(13,0,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(81,0,l),
+(183,510,l),
+(115,510,l),
+(13,0,l)
+);
+}
+);
+width = 196;
 }
 );
 metricRight = "=|";

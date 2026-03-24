@@ -1,5 +1,5 @@
 {
-color = 0;
+color = 6;
 glyphname = Idieresis.ss01;
 layers = (
 {
@@ -53,6 +53,58 @@ ref = dieresiscomb.ss01;
 }
 );
 width = 254;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-91,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 254;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-62,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 254;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-77,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 242;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-58,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 210;
 }
 );
 }

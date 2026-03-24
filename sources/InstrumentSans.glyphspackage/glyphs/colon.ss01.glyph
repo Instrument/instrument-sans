@@ -1,60 +1,128 @@
 {
-color = 0;
+color = 6;
 glyphname = colon.ss01;
-kernLeft = KO_colon;
-kernRight = KO_colon;
+kernLeft = colon;
+kernRight = colon;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
+alignment = 1;
 ref = period.ss01;
 },
 {
-pos = (0,380);
+alignment = 1;
+pos = (160,0);
 ref = period.ss01;
 }
 );
-width = 213;
+width = 373;
 },
 {
 layerId = m002;
 shapes = (
 {
+alignment = 1;
 ref = period.ss01;
 },
 {
-pos = (0,380);
+alignment = 1;
+pos = (200,0);
 ref = period.ss01;
 }
 );
-width = 255;
+width = 455;
 },
 {
 layerId = m003;
 shapes = (
 {
+alignment = 1;
 ref = period.ss01;
 },
 {
-pos = (0,336);
+alignment = 1;
+pos = (200,0);
 ref = period.ss01;
 }
 );
-width = 242;
+width = 442;
 },
 {
 layerId = m004;
 shapes = (
 {
+alignment = 1;
 ref = period.ss01;
 },
 {
-pos = (0,325);
+alignment = 1;
+pos = (240,0);
 ref = period.ss01;
 }
 );
-width = 285;
+width = 525;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 1;
+ref = period.ss01;
+},
+{
+alignment = 1;
+pos = (240,0);
+ref = period.ss01;
+}
+);
+width = 525;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 1;
+ref = period.ss01;
+},
+{
+alignment = 1;
+pos = (200,0);
+ref = period.ss01;
+}
+);
+width = 455;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 1;
+ref = period.ss01;
+},
+{
+alignment = 1;
+pos = (200,0);
+ref = period.ss01;
+}
+);
+width = 442;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 1;
+ref = period.ss01;
+},
+{
+alignment = 1;
+pos = (160,0);
+ref = period.ss01;
+}
+);
+width = 373;
 }
 );
 metricLeft = period.ss01;

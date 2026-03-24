@@ -1,9 +1,37 @@
 {
 glyphname = exclam.case;
-kernLeft = KO_exclam.ss01;
-kernRight = KO_exclam;
+kernLeft = exclam.ss01;
+kernRight = exclam;
 layers = (
 {
+background = {
+anchors = (
+{
+name = top;
+pos = (116.5,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(143,200,l),
+(155,720,l),
+(79,720,l),
+(91,200,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(162,0,l),
+(162,91,l),
+(71,91,l),
+(71,0,l)
+);
+}
+);
+};
 guides = (
 {
 angle = 90;
@@ -17,23 +45,24 @@ pos = (169,192);
 layerId = m01;
 shapes = (
 {
-closed = 1;
-nodes = (
-(143,200,l),
-(155,720,l),
-(79,720,l),
-(91,200,l)
-);
-},
-{
 pos = (10,0);
 ref = period;
+},
+{
+pos = (39,0);
+ref = _exclam.bar.case;
 }
 );
 width = 233;
 },
 {
-layerId = m002;
+background = {
+anchors = (
+{
+name = top;
+pos = (137.5,510);
+}
+);
 shapes = (
 {
 closed = 1;
@@ -45,13 +74,58 @@ nodes = (
 );
 },
 {
+closed = 1;
+nodes = (
+(189,0,l),
+(189,103,l),
+(86,103,l),
+(86,0,l)
+);
+}
+);
+};
+layerId = m002;
+shapes = (
+{
 pos = (10,0);
 ref = period;
+},
+{
+pos = (54,0);
+ref = _exclam.bar.case;
 }
 );
 width = 275;
 },
 {
+background = {
+anchors = (
+{
+name = top;
+pos = (131,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(187,254,l),
+(209,720,l),
+(53,720,l),
+(75,254,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(210,0,l),
+(210,158,l),
+(52,158,l),
+(52,0,l)
+);
+}
+);
+};
 guides = (
 {
 angle = 90;
@@ -65,22 +139,45 @@ pos = (169,192);
 layerId = m003;
 shapes = (
 {
-closed = 1;
-nodes = (
-(187,254,l),
-(209,720,l),
-(53,720,l),
-(75,254,l)
-);
-},
-{
 pos = (10,0);
 ref = period;
+},
+{
+pos = (13,0);
+ref = _exclam.bar.case;
 }
 );
 width = 262;
 },
 {
+background = {
+anchors = (
+{
+name = top;
+pos = (152.5,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(213,274,l),
+(235,720,l),
+(69,720,l),
+(91,274,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(235,0,l),
+(235,165,l),
+(70,165,l),
+(70,0,l)
+);
+}
+);
+};
 guides = (
 {
 angle = 90;
@@ -94,6 +191,26 @@ pos = (169,192);
 layerId = m004;
 shapes = (
 {
+pos = (10,0);
+ref = period;
+},
+{
+pos = (29,0);
+ref = _exclam.bar.case;
+}
+);
+width = 305;
+},
+{
+background = {
+anchors = (
+{
+name = top;
+pos = (203.5,510);
+}
+);
+shapes = (
+{
 closed = 1;
 nodes = (
 (213,274,l),
@@ -103,11 +220,184 @@ nodes = (
 );
 },
 {
+closed = 1;
+nodes = (
+(184,0,l),
+(217,165,l),
+(52,165,l),
+(19,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 90;
+pos = (64,192);
+},
+{
+angle = 90;
+pos = (169,192);
+}
+);
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
 pos = (10,0);
 ref = period;
+},
+{
+pos = (29,0);
+ref = _exclam.bar.case;
 }
 );
 width = 305;
+},
+{
+background = {
+anchors = (
+{
+name = top;
+pos = (188.9,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(168,210,l),
+(180,720,l),
+(94,720,l),
+(106,210,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(138,0,l),
+(159,103,l),
+(56,103,l),
+(35,0,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+pos = (10,0);
+ref = period;
+},
+{
+pos = (54,0);
+ref = _exclam.bar.case;
+}
+);
+width = 275;
+},
+{
+background = {
+anchors = (
+{
+name = top;
+pos = (182.4,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(187,254,l),
+(209,720,l),
+(53,720,l),
+(75,254,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(159,0,l),
+(191,158,l),
+(33,158,l),
+(1,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 90;
+pos = (64,192);
+},
+{
+angle = 90;
+pos = (169,192);
+}
+);
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+pos = (10,0);
+ref = period;
+},
+{
+pos = (13,0);
+ref = _exclam.bar.case;
+}
+);
+width = 262;
+},
+{
+background = {
+anchors = (
+{
+name = top;
+pos = (167.301,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(143,200,l),
+(155,720,l),
+(79,720,l),
+(91,200,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(111,0,l),
+(129,91,l),
+(38,91,l),
+(20,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 90;
+pos = (64,192);
+},
+{
+angle = 90;
+pos = (169,192);
+}
+);
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+pos = (10,0);
+ref = period;
+},
+{
+pos = (38,0);
+ref = _exclam.bar.case;
+}
+);
+width = 233;
 }
 );
 }

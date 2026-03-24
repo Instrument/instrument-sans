@@ -1,7 +1,8 @@
 {
+color = 6;
 glyphname = umacron;
-kernLeft = KO_u;
-kernRight = KO_u;
+kernLeft = u;
+kernRight = u;
 layers = (
 {
 layerId = m01;
@@ -54,6 +55,58 @@ ref = macroncomb;
 }
 );
 width = 611;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = u;
+},
+{
+pos = (62,0);
+ref = macroncomb;
+}
+);
+width = 611;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = u;
+},
+{
+pos = (62,0);
+ref = macroncomb;
+}
+);
+width = 589;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = u;
+},
+{
+pos = (23,0);
+ref = macroncomb;
+}
+);
+width = 454;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = u;
+},
+{
+pos = (23,0);
+ref = macroncomb;
+}
+);
+width = 434;
 }
 );
 unicode = 363;

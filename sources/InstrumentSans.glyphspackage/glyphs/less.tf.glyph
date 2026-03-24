@@ -1,13 +1,15 @@
 {
+color = 6;
 glyphname = less.tf;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
+alignment = 3;
 angle = 180;
-pos = (531,742);
-ref = greater;
+pos = (500,732);
+ref = greater.tf;
 }
 );
 width = 500;
@@ -16,9 +18,10 @@ width = 500;
 layerId = m002;
 shapes = (
 {
+alignment = 3;
 angle = 180;
-pos = (531,742);
-ref = greater;
+pos = (600,732);
+ref = greater.tf;
 }
 );
 width = 600;
@@ -27,9 +30,10 @@ width = 600;
 layerId = m003;
 shapes = (
 {
+alignment = 3;
 angle = 180;
-pos = (551,742);
-ref = greater;
+pos = (500,742);
+ref = greater.tf;
 }
 );
 width = 500;
@@ -38,12 +42,61 @@ width = 500;
 layerId = m004;
 shapes = (
 {
+alignment = 3;
 angle = 180;
-pos = (551,742);
-ref = greater;
+pos = (600,742);
+ref = greater.tf;
 }
 );
 width = 600;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (646,742);
+ref = greater.tf;
+}
+);
+width = 600;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (644,732);
+ref = greater.tf;
+}
+);
+width = 600;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (546,742);
+ref = greater.tf;
+}
+);
+width = 500;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (544,732);
+ref = greater.tf;
+}
+);
+width = 500;
 }
 );
 userData = {

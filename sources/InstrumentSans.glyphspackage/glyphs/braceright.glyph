@@ -1,10 +1,12 @@
 {
+color = 6;
 glyphname = braceright;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
+alignment = 3;
 angle = 180;
 pos = (336,642);
 ref = braceleft;
@@ -16,6 +18,7 @@ width = 336;
 layerId = m002;
 shapes = (
 {
+alignment = 3;
 angle = 180;
 pos = (406,642);
 ref = braceleft;
@@ -27,6 +30,7 @@ width = 406;
 layerId = m003;
 shapes = (
 {
+alignment = 3;
 angle = 180;
 pos = (376,641);
 ref = braceleft;
@@ -38,12 +42,61 @@ width = 376;
 layerId = m004;
 shapes = (
 {
+alignment = 3;
 angle = 180;
 pos = (456,642);
 ref = braceleft;
 }
 );
 width = 456;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (482,642);
+ref = braceleft;
+}
+);
+width = 456;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (432,642);
+ref = braceleft;
+}
+);
+width = 406;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (402,641);
+ref = braceleft;
+}
+);
+width = 376;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 3;
+angle = 180;
+pos = (362,642);
+ref = braceleft;
+}
+);
+width = 336;
 }
 );
 metricLeft = "=|braceleft";

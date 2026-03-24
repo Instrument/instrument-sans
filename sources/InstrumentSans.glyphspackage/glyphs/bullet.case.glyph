@@ -48,6 +48,54 @@ scale = (3.6,3.6);
 }
 );
 width = 714;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = -1;
+pos = (-9,74);
+ref = period;
+scale = (3.6,3.6);
+}
+);
+width = 714;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = -1;
+pos = (-91,109);
+ref = period;
+scale = (5.5,5.5);
+}
+);
+width = 720;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = -1;
+pos = (44,110);
+ref = period;
+scale = (3.4,3.4);
+}
+);
+width = 623;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = -1;
+pos = (2,180);
+ref = period;
+scale = (4.5,4.5);
+}
+);
+width = 533;
 }
 );
 metricLeft = period;

@@ -1,0 +1,112 @@
+{
+color = 6;
+glyphname = Rcommaaccent.ss05.ss01;
+kernLeft = R.ss05;
+kernRight = R;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (107,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 430;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (96,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 466;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (218,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 648;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (191,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 662;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (107,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 430;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (96,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 466;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (218,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 648;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (191,0);
+ref = commaaccentcomb.ss01;
+}
+);
+width = 662;
+}
+);
+}

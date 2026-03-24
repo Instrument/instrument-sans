@@ -1,41 +1,86 @@
 {
+color = 6;
 glyphname = cedilla;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
+alignment = 1;
 ref = cedillacomb;
 }
 );
-width = 301;
+width = 305;
 },
 {
 layerId = m002;
 shapes = (
 {
+alignment = 1;
 ref = cedillacomb;
 }
 );
-width = 301;
+width = 355;
 },
 {
 layerId = m003;
 shapes = (
 {
+alignment = 1;
 ref = cedillacomb;
 }
 );
-width = 301;
+width = 335;
 },
 {
 layerId = m004;
 shapes = (
 {
+alignment = 1;
 ref = cedillacomb;
 }
 );
-width = 301;
+width = 385;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 1;
+ref = cedillacomb;
+}
+);
+width = 385;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 1;
+ref = cedillacomb;
+}
+);
+width = 355;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 1;
+ref = cedillacomb;
+}
+);
+width = 335;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 1;
+ref = cedillacomb;
+}
+);
+width = 305;
 }
 );
 unicode = 184;

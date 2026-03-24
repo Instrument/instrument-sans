@@ -44,6 +44,50 @@ scale = (1.4,1.4);
 }
 );
 width = 351;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+pos = (45,245);
+ref = period;
+scale = (1.4,1.4);
+}
+);
+width = 351;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+pos = (47,299);
+ref = period;
+scale = (1.5,1.5);
+}
+);
+width = 307;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+pos = (54,252);
+ref = period;
+scale = (1.4,1.4);
+}
+);
+width = 306;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+pos = (54,295);
+ref = period;
+scale = (1.5,1.5);
+}
+);
+width = 258;
 }
 );
 metricLeft = period;

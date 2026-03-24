@@ -1,4 +1,5 @@
 {
+color = 6;
 glyphname = semicolon.case;
 layers = (
 {
@@ -10,12 +11,9 @@ pos = (197,614);
 layerId = m01;
 shapes = (
 {
-pos = (0,138);
-ref = comma;
-},
-{
-pos = (0,518);
-ref = period;
+alignment = 3;
+pos = (0,140);
+ref = semicolon;
 }
 );
 width = 213;
@@ -24,12 +22,9 @@ width = 213;
 layerId = m002;
 shapes = (
 {
-pos = (0,131);
-ref = comma;
-},
-{
-pos = (0,511);
-ref = period;
+alignment = 3;
+pos = (0,130);
+ref = semicolon;
 }
 );
 width = 255;
@@ -46,12 +41,9 @@ ref = colon.ss01;
 layerId = m003;
 shapes = (
 {
+alignment = 3;
 pos = (0,130);
-ref = comma;
-},
-{
-pos = (0,466);
-ref = period;
+ref = semicolon;
 }
 );
 width = 242;
@@ -68,15 +60,77 @@ ref = colon.ss01;
 layerId = m004;
 shapes = (
 {
+alignment = 3;
 pos = (0,130);
-ref = comma;
-},
-{
-pos = (0,455);
-ref = period;
+ref = semicolon;
 }
 );
 width = 285;
+},
+{
+background = {
+shapes = (
+{
+pos = (-1,0);
+ref = colon.ss01;
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 3;
+pos = (26,130);
+ref = semicolon;
+}
+);
+width = 285;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 3;
+pos = (26,130);
+ref = semicolon;
+}
+);
+width = 255;
+},
+{
+background = {
+shapes = (
+{
+pos = (-1,0);
+ref = colon.ss01;
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 3;
+pos = (26,130);
+ref = semicolon;
+}
+);
+width = 242;
+},
+{
+guides = (
+{
+pos = (197,614);
+}
+);
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 3;
+pos = (28,140);
+ref = semicolon;
+}
+);
+width = 213;
 }
 );
 metricLeft = colon;

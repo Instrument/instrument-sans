@@ -44,6 +44,50 @@ ref = upArrow;
 }
 );
 width = 870;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+angle = -90;
+pos = (60,770);
+ref = upArrow;
+}
+);
+width = 870;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+angle = -90;
+pos = (60,750);
+ref = upArrow;
+}
+);
+width = 850;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+angle = -90;
+pos = (-1,750);
+ref = upArrow;
+}
+);
+width = 718;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+angle = -90;
+pos = (-15,750);
+ref = upArrow;
+}
+);
+width = 690;
 }
 );
 metricLeft = "=60";

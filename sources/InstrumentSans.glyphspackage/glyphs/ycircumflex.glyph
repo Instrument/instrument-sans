@@ -1,7 +1,8 @@
 {
+color = 6;
 glyphname = ycircumflex;
-kernLeft = KO_v;
-kernRight = KO_y;
+kernLeft = v;
+kernRight = y;
 layers = (
 {
 layerId = m01;
@@ -54,6 +55,58 @@ ref = circumflexcomb;
 }
 );
 width = 543;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (8,0);
+ref = circumflexcomb;
+}
+);
+width = 542;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (17,0);
+ref = circumflexcomb;
+}
+);
+width = 523;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (-2,0);
+ref = circumflexcomb;
+}
+);
+width = 426;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = y;
+},
+{
+pos = (-13,0);
+ref = circumflexcomb;
+}
+);
+width = 388;
 }
 );
 unicode = 375;

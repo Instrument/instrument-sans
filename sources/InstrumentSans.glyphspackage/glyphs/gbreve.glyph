@@ -1,7 +1,8 @@
 {
+color = 6;
 glyphname = gbreve;
-kernLeft = KO_g;
-kernRight = KO_u;
+kernLeft = g;
+kernRight = u;
 layers = (
 {
 layerId = m01;
@@ -54,6 +55,58 @@ ref = brevecomb;
 }
 );
 width = 628;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = g;
+},
+{
+pos = (65,0);
+ref = brevecomb;
+}
+);
+width = 628;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = g;
+},
+{
+pos = (62,0);
+ref = brevecomb;
+}
+);
+width = 606;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = g;
+},
+{
+pos = (20,0);
+ref = brevecomb;
+}
+);
+width = 479;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = g;
+},
+{
+pos = (21,0);
+ref = brevecomb;
+}
+);
+width = 448;
 }
 );
 unicode = 287;

@@ -1,7 +1,8 @@
 {
+color = 4;
 glyphname = v;
-kernLeft = KO_v;
-kernRight = KO_y;
+kernLeft = v;
+kernRight = y;
 layers = (
 {
 background = {
@@ -274,6 +275,186 @@ nodes = (
 }
 );
 width = 543;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(293,0,l),
+(596,510,l),
+(439,510,l),
+(188,34,l),
+(272,34,l),
+(210,510,l),
+(49,510,l),
+(148,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 21.5103;
+pos = (99,255);
+showMeasurement = 1;
+},
+{
+angle = -21.5103;
+pos = (445,255);
+showMeasurement = 1;
+}
+);
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+closed = 1;
+nodes = (
+(293,0,l),
+(596,510,l),
+(432,510,l),
+(181,34,l),
+(267,34,l),
+(205,510,l),
+(49,510,l),
+(148,0,l)
+);
+}
+);
+width = 543;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(243,0,l),
+(556,510,l),
+(474,510,l),
+(208,54,l),
+(240,54,l),
+(155,510,l),
+(69,510,l),
+(178,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 22.4761;
+pos = (124,255);
+showMeasurement = 1;
+},
+{
+angle = -22.4761;
+pos = (400,255);
+showMeasurement = 1;
+}
+);
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(243,0,l),
+(556,510,l),
+(470,510,l),
+(204,54,l),
+(237,54,l),
+(152,510,l),
+(69,510,l),
+(178,0,l)
+);
+}
+);
+width = 523;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(237,0,l),
+(463,510,l),
+(325,510,l),
+(170,75,l),
+(189,75,l),
+(207,510,l),
+(65,510,l),
+(87,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = -13.6656;
+pos = (350,255);
+showMeasurement = 1;
+},
+{
+angle = 13.6656;
+pos = (76,255);
+showMeasurement = 1;
+}
+);
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+closed = 1;
+nodes = (
+(237,0,l),
+(463,510,l),
+(321,510,l),
+(166,75,l),
+(186,75,l),
+(204,510,l),
+(65,510,l),
+(87,0,l)
+);
+}
+);
+width = 426;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(166,0,l),
+(419,510,l),
+(351,510,l),
+(145,75,l),
+(175,75,l),
+(142,510,l),
+(71,510,l),
+(120,0,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(166,0,l),
+(419,510,l),
+(348,510,l),
+(142,75,l),
+(174,75,l),
+(141,510,l),
+(72,510,l),
+(120,0,l)
+);
+}
+);
+width = 388;
 }
 );
 unicode = 118;

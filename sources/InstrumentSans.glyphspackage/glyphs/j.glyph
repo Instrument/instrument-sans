@@ -1,7 +1,8 @@
 {
+color = 6;
 glyphname = j;
-kernLeft = KO_j;
-kernRight = KO_j;
+kernLeft = j;
+kernRight = j;
 layers = (
 {
 layerId = m01;
@@ -138,6 +139,142 @@ ref = dotaccentcomb;
 }
 );
 width = 270;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(153,-215,o),
+(210,-152,o),
+(210,-49,cs),
+(210,510,l),
+(60,510,l),
+(60,-37,ls),
+(60,-70,o),
+(40,-87,o),
+(6,-87,cs),
+(-7,-87,o),
+(-20,-85,o),
+(-30,-81,c),
+(-30,-206,l),
+(-10,-212,o),
+(9,-215,o),
+(32,-215,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(188,562,o),
+(230,605,o),
+(230,658,cs),
+(230,716,o),
+(188,755,o),
+(137,755,cs),
+(84,755,o),
+(40,716,o),
+(40,658,cs),
+(40,605,o),
+(84,562,o),
+(137,562,cs)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (-5,0);
+ref = dotaccentcomb;
+}
+);
+width = 270;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (14,0);
+ref = dotaccentcomb;
+}
+);
+width = 240;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(133,-215,o),
+(182,-168,o),
+(182,-84,cs),
+(182,510,l),
+(44,510,l),
+(44,-64,ls),
+(44,-88,o),
+(28,-97,o),
+(7,-97,cs),
+(-4,-97,o),
+(-13,-96,o),
+(-20,-93,c),
+(-20,-208,l),
+(-4,-213,o),
+(12,-215,o),
+(35,-215,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(162,580,o),
+(199,618,o),
+(199,669,cs),
+(199,719,o),
+(162,755,o),
+(113,755,cs),
+(65,755,o),
+(27,719,o),
+(27,669,cs),
+(27,618,o),
+(65,580,o),
+(113,580,cs)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (-19,0);
+ref = dotaccentcomb;
+}
+);
+width = 226;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = jdotless;
+},
+{
+pos = (-4,0);
+ref = dotaccentcomb;
+}
+);
+width = 196;
 }
 );
 unicode = 106;

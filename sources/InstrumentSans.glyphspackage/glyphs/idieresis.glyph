@@ -1,6 +1,7 @@
 {
+color = 6;
 glyphname = idieresis;
-kernLeft = KO_idieresis;
+kernLeft = idieresis;
 layers = (
 {
 layerId = m01;
@@ -53,6 +54,58 @@ ref = dieresiscomb;
 }
 );
 width = 270;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-120,0);
+ref = dieresiscomb;
+}
+);
+width = 270;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-101,0);
+ref = dieresiscomb;
+}
+);
+width = 240;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-122,0);
+ref = dieresiscomb;
+}
+);
+width = 226;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-99,0);
+ref = dieresiscomb;
+}
+);
+width = 196;
 }
 );
 unicode = 239;

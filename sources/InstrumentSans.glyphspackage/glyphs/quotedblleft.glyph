@@ -1,7 +1,8 @@
 {
+color = 6;
 glyphname = quotedblleft;
-kernLeft = KO_quotedblleft.ss01;
-kernRight = KO_quotedblleft.ss01;
+kernLeft = quotedblleft.ss01;
+kernRight = quotedblleft.ss01;
 layers = (
 {
 background = {
@@ -18,10 +19,12 @@ ref = quoteleft.ss01;
 layerId = m01;
 shapes = (
 {
-pos = (150,0);
+alignment = 1;
 ref = quoteleft;
 },
 {
+alignment = 1;
+pos = (150,0);
 ref = quoteleft;
 }
 );
@@ -42,10 +45,12 @@ ref = quoteleft.ss01;
 layerId = m002;
 shapes = (
 {
-pos = (154,0);
+alignment = 1;
 ref = quoteleft;
 },
 {
+alignment = 1;
+pos = (154,0);
 ref = quoteleft;
 }
 );
@@ -66,10 +71,12 @@ ref = quoteleft.ss01;
 layerId = m003;
 shapes = (
 {
-pos = (200,0);
+alignment = 1;
 ref = quoteleft;
 },
 {
+alignment = 1;
+pos = (200,0);
 ref = quoteleft;
 }
 );
@@ -90,14 +97,120 @@ ref = quoteleft.ss01;
 layerId = m004;
 shapes = (
 {
-pos = (217,0);
+alignment = 1;
 ref = quoteleft;
 },
 {
+alignment = 1;
+pos = (217,0);
 ref = quoteleft;
 }
 );
 width = 502;
+},
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (216,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 1;
+ref = quoteleft;
+},
+{
+alignment = 1;
+pos = (217,0);
+ref = quoteleft;
+}
+);
+width = 502;
+},
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (155,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 1;
+ref = quoteleft;
+},
+{
+alignment = 1;
+pos = (154,0);
+ref = quoteleft;
+}
+);
+width = 409;
+},
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (199,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 1;
+ref = quoteleft;
+},
+{
+alignment = 1;
+pos = (200,0);
+ref = quoteleft;
+}
+);
+width = 442;
+},
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (150,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 1;
+ref = quoteleft;
+},
+{
+alignment = 1;
+pos = (150,0);
+ref = quoteleft;
+}
+);
+width = 363;
 }
 );
 metricLeft = "=|quoteright";

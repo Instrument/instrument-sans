@@ -1,63 +1,128 @@
 {
-color = 0;
+color = 6;
 glyphname = quotedblright.ss01;
-kernLeft = KO_quotedblright;
-kernRight = KO_quoteright;
+kernLeft = quotedblright;
+kernRight = quoteright;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
+alignment = 1;
 ref = quoteright.ss01;
 },
 {
+alignment = 1;
 pos = (150,0);
 ref = quoteright.ss01;
 }
 );
-width = 371;
+width = 363;
 },
 {
 layerId = m002;
 shapes = (
 {
-pos = (5,0);
+alignment = 1;
 ref = quoteright.ss01;
 },
 {
-pos = (159,0);
+alignment = 1;
+pos = (155,0);
 ref = quoteright.ss01;
 }
 );
-width = 420;
+width = 410;
 },
 {
 layerId = m003;
 shapes = (
 {
-pos = (7,0);
+alignment = 1;
 ref = quoteright.ss01;
 },
 {
-pos = (206,0);
+alignment = 1;
+pos = (201,0);
 ref = quoteright.ss01;
 }
 );
-width = 456;
+width = 443;
 },
 {
 layerId = m004;
 shapes = (
 {
-pos = (8,0);
+alignment = 1;
 ref = quoteright.ss01;
 },
 {
-pos = (224,0);
+alignment = 1;
+pos = (215,0);
 ref = quoteright.ss01;
 }
 );
-width = 519;
+width = 500;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 1;
+ref = quoteright.ss01;
+},
+{
+alignment = 1;
+pos = (215,0);
+ref = quoteright.ss01;
+}
+);
+width = 500;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 1;
+ref = quoteright.ss01;
+},
+{
+alignment = 1;
+pos = (155,0);
+ref = quoteright.ss01;
+}
+);
+width = 410;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 1;
+ref = quoteright.ss01;
+},
+{
+alignment = 1;
+pos = (201,0);
+ref = quoteright.ss01;
+}
+);
+width = 443;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 1;
+ref = quoteright.ss01;
+},
+{
+alignment = 1;
+pos = (150,0);
+ref = quoteright.ss01;
+}
+);
+width = 363;
 }
 );
 metricLeft = quoteright;

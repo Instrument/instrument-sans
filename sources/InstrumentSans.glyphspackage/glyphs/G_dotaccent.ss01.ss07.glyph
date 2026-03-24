@@ -1,8 +1,8 @@
 {
 color = 6;
 glyphname = Gdotaccent.ss01.ss07;
-kernLeft = KO_O;
-kernRight = KO_G.ss07;
+kernLeft = O;
+kernRight = G.ss07;
 layers = (
 {
 layerId = m01;
@@ -55,6 +55,58 @@ ref = dotaccentcomb.ss01;
 }
 );
 width = 776;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (279,210);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 776;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (319,210);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 765;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (163,210);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 515;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (183,210);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 473;
 }
 );
 }

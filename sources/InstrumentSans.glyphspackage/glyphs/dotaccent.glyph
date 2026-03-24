@@ -1,10 +1,12 @@
 {
+color = 6;
 glyphname = dotaccent;
 layers = (
 {
 layerId = m01;
 shapes = (
 {
+alignment = 1;
 ref = dotaccentcomb;
 }
 );
@@ -14,6 +16,7 @@ width = 204;
 layerId = m002;
 shapes = (
 {
+alignment = 1;
 ref = dotaccentcomb;
 }
 );
@@ -23,6 +26,7 @@ width = 212;
 layerId = m003;
 shapes = (
 {
+alignment = 1;
 ref = dotaccentcomb;
 }
 );
@@ -32,10 +36,51 @@ width = 264;
 layerId = m004;
 shapes = (
 {
+alignment = 1;
 ref = dotaccentcomb;
 }
 );
 width = 280;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 1;
+ref = dotaccentcomb;
+}
+);
+width = 280;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 1;
+ref = dotaccentcomb;
+}
+);
+width = 212;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 1;
+ref = dotaccentcomb;
+}
+);
+width = 264;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 1;
+ref = dotaccentcomb;
+}
+);
+width = 204;
 }
 );
 unicode = 729;

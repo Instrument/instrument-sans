@@ -1,32 +1,72 @@
 {
+color = 6;
 glyphname = ellipsis;
 layers = (
 {
 background = {
+anchors = (
+{
+name = "#entry";
+},
+{
+name = "#exit";
+pos = (472,0);
+},
+{
+name = _top;
+pos = (106.5,91);
+},
+{
+name = top;
+pos = (426.5,510);
+}
+);
 shapes = (
 {
-ref = period.ss01;
+closed = 1;
+nodes = (
+(152,0,l),
+(152,91,l),
+(61,91,l),
+(61,0,l)
+);
 },
 {
-pos = (160,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(312,0,l),
+(312,91,l),
+(221,91,l),
+(221,0,l)
+);
 },
 {
-pos = (320,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(472,0,l),
+(472,91,l),
+(381,91,l),
+(381,0,l)
+);
 }
 );
 };
 layerId = m01;
 shapes = (
 {
+alignment = 1;
+anchor = "#exit";
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (160,0);
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (320,0);
 ref = period;
 }
@@ -35,30 +75,69 @@ width = 533;
 },
 {
 background = {
+anchors = (
+{
+name = "#entry";
+},
+{
+name = "#exit";
+pos = (579,0);
+},
+{
+name = _top;
+pos = (127.5,103);
+},
+{
+name = top;
+pos = (527.5,510);
+}
+);
 shapes = (
 {
-ref = period.ss01;
+closed = 1;
+nodes = (
+(179,0,l),
+(179,103,l),
+(76,103,l),
+(76,0,l)
+);
 },
 {
-pos = (200,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(379,0,l),
+(379,103,l),
+(276,103,l),
+(276,0,l)
+);
 },
 {
-pos = (400,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(579,0,l),
+(579,103,l),
+(476,103,l),
+(476,0,l)
+);
 }
 );
 };
 layerId = m002;
 shapes = (
 {
+alignment = 1;
+anchor = "#exit";
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (200,0);
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (400,0);
 ref = period;
 }
@@ -67,30 +146,69 @@ width = 655;
 },
 {
 background = {
+anchors = (
+{
+name = "#entry";
+},
+{
+name = "#exit";
+pos = (600,0);
+},
+{
+name = _top;
+pos = (121,158);
+},
+{
+name = top;
+pos = (521,510);
+}
+);
 shapes = (
 {
-ref = period.ss01;
+closed = 1;
+nodes = (
+(200,0,l),
+(200,158,l),
+(42,158,l),
+(42,0,l)
+);
 },
 {
-pos = (200,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(400,0,l),
+(400,158,l),
+(242,158,l),
+(242,0,l)
+);
 },
 {
-pos = (400,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(600,0,l),
+(600,158,l),
+(442,158,l),
+(442,0,l)
+);
 }
 );
 };
 layerId = m003;
 shapes = (
 {
+alignment = 1;
+anchor = "#exit";
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (200,0);
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (400,0);
 ref = period;
 }
@@ -99,35 +217,362 @@ width = 642;
 },
 {
 background = {
+anchors = (
+{
+name = "#entry";
+},
+{
+name = "#exit";
+pos = (705,0);
+},
+{
+name = _top;
+pos = (142.5,165);
+},
+{
+name = top;
+pos = (622.5,510);
+}
+);
 shapes = (
 {
-ref = period.ss01;
+closed = 1;
+nodes = (
+(225,0,l),
+(225,165,l),
+(60,165,l),
+(60,0,l)
+);
 },
 {
-pos = (240,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(465,0,l),
+(465,165,l),
+(300,165,l),
+(300,0,l)
+);
 },
 {
-pos = (480,0);
-ref = period.ss01;
+closed = 1;
+nodes = (
+(705,0,l),
+(705,165,l),
+(540,165,l),
+(540,0,l)
+);
 }
 );
 };
 layerId = m004;
 shapes = (
 {
+alignment = 1;
+anchor = "#exit";
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (240,0);
 ref = period;
 },
 {
+alignment = 1;
+anchor = "#exit";
 pos = (480,0);
 ref = period;
 }
 );
 width = 765;
+},
+{
+background = {
+anchors = (
+{
+name = "#entry";
+pos = (-51,0);
+},
+{
+name = "#exit";
+pos = (671,0);
+},
+{
+name = _top;
+pos = (124,165);
+},
+{
+name = top;
+pos = (673,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(174,0,l),
+(207,165,l),
+(42,165,l),
+(9,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(414,0,l),
+(447,165,l),
+(282,165,l),
+(249,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(654,0,l),
+(687,165,l),
+(522,165,l),
+(489,0,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+alignment = 1;
+anchor = "#exit";
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (242,0);
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (484,0);
+ref = period;
+}
+);
+width = 769;
+},
+{
+background = {
+anchors = (
+{
+name = "#entry";
+pos = (-51,0);
+},
+{
+name = "#exit";
+pos = (539,0);
+},
+{
+name = _top;
+pos = (97,103);
+},
+{
+name = top;
+pos = (578,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(128,0,l),
+(149,103,l),
+(46,103,l),
+(25,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(328,0,l),
+(349,103,l),
+(246,103,l),
+(225,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(528,0,l),
+(549,103,l),
+(446,103,l),
+(425,0,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+alignment = 1;
+anchor = "#exit";
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (190,0);
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (380,0);
+ref = period;
+}
+);
+width = 635;
+},
+{
+background = {
+anchors = (
+{
+name = "#entry";
+pos = (-51,0);
+},
+{
+name = "#exit";
+pos = (566,0);
+},
+{
+name = _top;
+pos = (101,158);
+},
+{
+name = top;
+pos = (572,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(149,0,l),
+(181,158,l),
+(23,158,l),
+(-9,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(349,0,l),
+(381,158,l),
+(223,158,l),
+(191,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(549,0,l),
+(581,158,l),
+(423,158,l),
+(391,0,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+alignment = 1;
+anchor = "#exit";
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (217,0);
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (434,0);
+ref = period;
+}
+);
+width = 676;
+},
+{
+background = {
+anchors = (
+{
+name = "#entry";
+pos = (-51,0);
+},
+{
+name = "#exit";
+pos = (430,0);
+},
+{
+name = _top;
+pos = (73.5,91);
+},
+{
+name = top;
+pos = (476.5,510);
+}
+);
+shapes = (
+{
+closed = 1;
+nodes = (
+(101,0,l),
+(119,91,l),
+(28,91,l),
+(10,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(261,0,l),
+(279,91,l),
+(188,91,l),
+(170,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(421,0,l),
+(439,91,l),
+(348,91,l),
+(330,0,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+alignment = 1;
+anchor = "#exit";
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (161,0);
+ref = period;
+},
+{
+alignment = 1;
+anchor = "#exit";
+pos = (322,0);
+ref = period;
+}
+);
+width = 535;
 }
 );
 metricLeft = period;
