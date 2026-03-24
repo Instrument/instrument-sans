@@ -1,0 +1,60 @@
+{
+glyphname = udieresis;
+kernLeft = KO_u;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (20,0);
+ref = dieresiscomb;
+}
+);
+width = 434;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (74,0);
+ref = dieresiscomb;
+}
+);
+width = 589;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (-8,0);
+ref = dieresiscomb;
+}
+);
+width = 454;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (51,0);
+ref = dieresiscomb;
+}
+);
+width = 611;
+}
+);
+unicode = 252;
+}

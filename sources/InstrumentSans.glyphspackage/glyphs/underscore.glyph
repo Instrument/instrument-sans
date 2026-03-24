@@ -1,0 +1,54 @@
+{
+glyphname = underscore;
+kernLeft = KO_underscore;
+kernRight = KO_underscore;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-64,-353);
+ref = endash;
+}
+);
+width = 316;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (-80,-356);
+ref = endash;
+}
+);
+width = 426;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (-44,-376);
+ref = endash;
+}
+);
+width = 366;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (-60,-387);
+ref = endash;
+}
+);
+width = 486;
+}
+);
+unicode = 95;
+userData = {
+KernOnSpecialSpacing = {
+L = underscore;
+R = underscore;
+};
+};
+}

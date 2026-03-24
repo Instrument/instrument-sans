@@ -1,0 +1,212 @@
+{
+color = 0;
+glyphname = i.ss01;
+kernLeft = KO_j;
+kernRight = KO_j;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (112,0);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(132,0,l),
+(132,510,l),
+(64,510,l),
+(64,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(139,633,l),
+(139,720,l),
+(54,720,l),
+(54,633,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 270;
+pos = (79,240);
+},
+{
+angle = 90;
+pos = (147,290);
+}
+);
+layerId = m01;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-12,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 196;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (168,0);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(160,0,l),
+(160,510,l),
+(80,510,l),
+(80,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(168,615,l),
+(168,712,l),
+(73,712,l),
+(73,615,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 270;
+pos = (90,240);
+},
+{
+angle = 90;
+pos = (158,290);
+}
+);
+layerId = m002;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (4,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 240;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (86,0);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(182,0,l),
+(182,510,l),
+(44,510,l),
+(44,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(189,590,l),
+(189,745,l),
+(37,745,l),
+(37,590,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 270;
+pos = (53,240);
+},
+{
+angle = 90;
+pos = (121,290);
+}
+);
+layerId = m003;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-33,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 226;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (136,0);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(210,0,l),
+(210,510,l),
+(60,510,l),
+(60,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(220,572,l),
+(220,745,l),
+(50,745,l),
+(50,572,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 270;
+pos = (103,240);
+},
+{
+angle = 90;
+pos = (171,290);
+}
+);
+layerId = m004;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-20,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 270;
+}
+);
+}

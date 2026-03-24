@@ -1,0 +1,60 @@
+{
+glyphname = Adieresis;
+kernLeft = KO_A;
+kernRight = KO_A;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (27,210);
+ref = dieresiscomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (143,210);
+ref = dieresiscomb;
+}
+);
+width = 728;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (10,210);
+ref = dieresiscomb;
+}
+);
+width = 490;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (113,210);
+ref = dieresiscomb;
+}
+);
+width = 736;
+}
+);
+unicode = 196;
+}

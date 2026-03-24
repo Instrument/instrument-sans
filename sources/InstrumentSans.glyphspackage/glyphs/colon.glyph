@@ -1,0 +1,61 @@
+{
+glyphname = colon;
+kernLeft = KO_colon.ss01;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (0,380);
+ref = period;
+}
+);
+width = 213;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (0,380);
+ref = period;
+}
+);
+width = 255;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (0,336);
+ref = period;
+}
+);
+width = 242;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (0,325);
+ref = period;
+}
+);
+width = 285;
+}
+);
+metricLeft = period;
+metricRight = period;
+unicode = 58;
+}

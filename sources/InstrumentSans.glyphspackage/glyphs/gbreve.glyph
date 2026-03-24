@@ -1,0 +1,60 @@
+{
+glyphname = gbreve;
+kernLeft = KO_g;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (21,0);
+ref = brevecomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (62,0);
+ref = brevecomb;
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (20,0);
+ref = brevecomb;
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (65,0);
+ref = brevecomb;
+}
+);
+width = 628;
+}
+);
+unicode = 287;
+}

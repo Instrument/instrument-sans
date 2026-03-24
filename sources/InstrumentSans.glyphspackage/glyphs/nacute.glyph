@@ -1,0 +1,60 @@
+{
+glyphname = nacute;
+kernLeft = KO_idotless;
+kernRight = KO_n;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (109,0);
+ref = acutecomb;
+}
+);
+width = 442;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (190,0);
+ref = acutecomb;
+}
+);
+width = 599;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (100,0);
+ref = acutecomb;
+}
+);
+width = 462;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (176,0);
+ref = acutecomb;
+}
+);
+width = 619;
+}
+);
+unicode = 324;
+}

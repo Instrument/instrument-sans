@@ -1,0 +1,60 @@
+{
+glyphname = umacron;
+kernLeft = KO_u;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (23,0);
+ref = macroncomb;
+}
+);
+width = 434;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (62,0);
+ref = macroncomb;
+}
+);
+width = 589;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (23,0);
+ref = macroncomb;
+}
+);
+width = 454;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (62,0);
+ref = macroncomb;
+}
+);
+width = 611;
+}
+);
+unicode = 363;
+}

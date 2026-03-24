@@ -1,0 +1,60 @@
+{
+glyphname = Sacute;
+kernLeft = KO_S;
+kernRight = KO_S;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (90,210);
+ref = acutecomb;
+}
+);
+width = 414;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (173,210);
+ref = acutecomb;
+}
+);
+width = 608;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (92,210);
+ref = acutecomb;
+}
+);
+width = 454;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = S;
+},
+{
+pos = (181,210);
+ref = acutecomb;
+}
+);
+width = 652;
+}
+);
+unicode = 346;
+}

@@ -1,0 +1,112 @@
+{
+glyphname = macroncomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (194,510);
+},
+{
+name = top;
+pos = (194,695);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(327,647,l),
+(327,695,l),
+(60,695,l),
+(60,647,l)
+);
+}
+);
+width = 387;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (233,510);
+},
+{
+name = top;
+pos = (233,700);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(406,642,l),
+(406,700,l),
+(60,700,l),
+(60,642,l)
+);
+}
+);
+width = 466;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (204,510);
+},
+{
+name = top;
+pos = (204,720);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(347,622,l),
+(347,720,l),
+(60,720,l),
+(60,622,l)
+);
+}
+);
+width = 407;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (244,510);
+},
+{
+name = top;
+pos = (244,725);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(427,617,l),
+(427,725,l),
+(60,725,l),
+(60,617,l)
+);
+}
+);
+width = 487;
+}
+);
+unicode = 772;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

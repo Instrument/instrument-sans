@@ -1,0 +1,95 @@
+{
+glyphname = caroncomb.alt;
+layers = (
+{
+anchors = (
+{
+name = _topright;
+pos = (60,720);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(126,720,l),
+(60,720,l),
+(60,503,l),
+(100,503,l)
+);
+}
+);
+width = 186;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (60,720);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(136,720,l),
+(60,720,l),
+(60,503,l),
+(110,503,l)
+);
+}
+);
+width = 196;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (60,720);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(176,720,l),
+(60,720,l),
+(60,483,l),
+(150,483,l)
+);
+}
+);
+width = 236;
+},
+{
+anchors = (
+{
+name = _topright;
+pos = (60,720);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(186,720,l),
+(60,720,l),
+(60,483,l),
+(160,483,l)
+);
+}
+);
+width = 246;
+}
+);
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

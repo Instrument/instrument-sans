@@ -1,0 +1,82 @@
+{
+glyphname = hyphen.case;
+kernLeft = KO_hyphen.case;
+kernRight = KO_hyphen.case;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (-18,0);
+ref = n;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(300,326,l),
+(300,394,l),
+(64,394,l),
+(64,326,l)
+);
+}
+);
+width = 364;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,322,l),
+(426,398,l),
+(80,398,l),
+(80,322,l)
+);
+}
+);
+width = 506;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(310,300,l),
+(310,420,l),
+(44,420,l),
+(44,300,l)
+);
+}
+);
+width = 354;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,300,l),
+(426,420,l),
+(60,420,l),
+(60,300,l)
+);
+}
+);
+width = 486;
+}
+);
+metricRight = "=|";
+userData = {
+KernOnSpecialSpacing = {
+L = hyphen;
+R = hyphen;
+};
+};
+}

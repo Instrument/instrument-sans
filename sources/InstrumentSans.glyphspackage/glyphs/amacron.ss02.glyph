@@ -1,0 +1,60 @@
+{
+color = 1;
+glyphname = amacron.ss02;
+kernLeft = KO_d;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (30,0);
+ref = macroncomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (70,0);
+ref = macroncomb;
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (36,0);
+ref = macroncomb;
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (70,0);
+ref = macroncomb;
+}
+);
+width = 628;
+}
+);
+}

@@ -1,0 +1,58 @@
+{
+glyphname = rightArrow;
+layers = (
+{
+layerId = m003;
+shapes = (
+{
+angle = -90;
+pos = (-1,750);
+ref = upArrow;
+}
+);
+width = 718;
+},
+{
+layerId = m01;
+shapes = (
+{
+angle = -90;
+pos = (-15,750);
+ref = upArrow;
+}
+);
+width = 690;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = -90;
+pos = (60,750);
+ref = upArrow;
+}
+);
+width = 850;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = -90;
+pos = (60,770);
+ref = upArrow;
+}
+);
+width = 870;
+}
+);
+metricLeft = "=60";
+metricRight = "=60";
+unicode = 8594;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

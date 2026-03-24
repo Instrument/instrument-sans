@@ -1,0 +1,128 @@
+{
+glyphname = caroncomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (205,510);
+},
+{
+name = top;
+pos = (205,740);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(238,583,l),
+(350,740,l),
+(306,740,l),
+(176,603,l),
+(234,603,l),
+(104,740,l),
+(60,740,l),
+(172,583,l)
+);
+}
+);
+width = 410;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (245,510);
+},
+{
+name = top;
+pos = (245,740);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(288,583,l),
+(430,740,l),
+(355,740,l),
+(205,603,l),
+(285,603,l),
+(135,740,l),
+(60,740,l),
+(202,583,l)
+);
+}
+);
+width = 490;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (225,510);
+},
+{
+name = top;
+pos = (225,740);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(288,583,l),
+(390,740,l),
+(289,740,l),
+(175,623,l),
+(275,623,l),
+(161,740,l),
+(60,740,l),
+(162,583,l)
+);
+}
+);
+width = 450;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (264,510);
+},
+{
+name = top;
+pos = (264,740);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(342,583,l),
+(468,740,l),
+(343,740,l),
+(202,613,l),
+(326,613,l),
+(185,740,l),
+(60,740,l),
+(186,583,l)
+);
+}
+);
+width = 528;
+}
+);
+unicode = 780;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

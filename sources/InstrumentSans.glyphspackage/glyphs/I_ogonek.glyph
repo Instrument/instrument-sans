@@ -1,0 +1,59 @@
+{
+glyphname = Iogonek;
+kernRight = KO_Iacute;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-64,0);
+ref = ogonekcomb;
+}
+);
+width = 210;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-66,0);
+ref = ogonekcomb;
+}
+);
+width = 254;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-32,0);
+ref = ogonekcomb;
+}
+);
+width = 242;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-63,0);
+ref = ogonekcomb;
+}
+);
+width = 254;
+}
+);
+unicode = 302;
+}

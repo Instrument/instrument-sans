@@ -1,0 +1,80 @@
+{
+glyphname = dcroat;
+kernLeft = KO_d;
+kernRight = KO_j;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = d;
+},
+{
+closed = 1;
+nodes = (
+(448,595,l),
+(448,643,l),
+(181,643,l),
+(181,595,l)
+);
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = d;
+},
+{
+closed = 1;
+nodes = (
+(606,595,l),
+(606,653,l),
+(271,653,l),
+(271,595,l)
+);
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = d;
+},
+{
+closed = 1;
+nodes = (
+(479,578,l),
+(479,671,l),
+(172,671,l),
+(172,578,l)
+);
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = d;
+},
+{
+closed = 1;
+nodes = (
+(628,578,l),
+(628,676,l),
+(242,676,l),
+(242,578,l)
+);
+}
+);
+width = 628;
+}
+);
+unicode = 273;
+}

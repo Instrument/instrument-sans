@@ -1,0 +1,118 @@
+{
+glyphname = quotedblbase;
+kernRight = KO_quotedblbase.ss01;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (-7,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (143,-634);
+ref = quoteright.ss01;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+pos = (143,0);
+ref = comma;
+},
+{
+pos = (-7,0);
+ref = comma;
+}
+);
+width = 357;
+},
+{
+background = {
+shapes = (
+{
+pos = (-6,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (149,-634);
+ref = quoteright.ss01;
+}
+);
+};
+layerId = m002;
+shapes = (
+{
+pos = (144,0);
+ref = comma;
+},
+{
+pos = (-6,0);
+ref = comma;
+}
+);
+width = 398;
+},
+{
+background = {
+shapes = (
+{
+pos = (-1,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (200,-634);
+ref = quoteright.ss01;
+}
+);
+};
+guides = (
+{
+pos = (211,116);
+}
+);
+layerId = m003;
+shapes = (
+{
+pos = (199,-42);
+ref = comma;
+},
+{
+pos = (-1,-42);
+ref = comma;
+}
+);
+width = 441;
+},
+{
+background = {
+shapes = (
+{
+pos = (-2,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (213,-634);
+ref = quoteright.ss01;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+pos = (212,-49);
+ref = comma;
+},
+{
+pos = (-2,-49);
+ref = comma;
+}
+);
+width = 497;
+}
+);
+metricLeft = quoteright;
+metricRight = quoteright;
+unicode = 8222;
+}

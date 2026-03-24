@@ -1,0 +1,60 @@
+{
+glyphname = Dcaron;
+kernLeft = KO_B;
+kernRight = KO_D;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = D;
+},
+{
+pos = (43,210);
+ref = caroncomb;
+}
+);
+width = 496;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = D;
+},
+{
+pos = (131,210);
+ref = caroncomb;
+}
+);
+width = 752;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = D;
+},
+{
+pos = (41,210);
+ref = caroncomb;
+}
+);
+width = 531;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = D;
+},
+{
+pos = (116,210);
+ref = caroncomb;
+}
+);
+width = 756;
+}
+);
+unicode = 270;
+}

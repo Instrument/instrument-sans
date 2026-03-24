@@ -1,0 +1,82 @@
+{
+color = 0;
+glyphname = semicolon.ss01;
+kernLeft = KO_colon;
+kernRight = KO_colon;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = comma.ss01;
+},
+{
+pos = (2,380);
+ref = period.ss01;
+}
+);
+width = 215;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = comma.ss01;
+},
+{
+pos = (2,380);
+ref = period.ss01;
+}
+);
+width = 257;
+},
+{
+background = {
+shapes = (
+{
+ref = colon.ss01;
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+ref = comma.ss01;
+},
+{
+pos = (2,336);
+ref = period.ss01;
+}
+);
+width = 244;
+},
+{
+background = {
+shapes = (
+{
+ref = colon.ss01;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+ref = comma.ss01;
+},
+{
+pos = (2,325);
+ref = period.ss01;
+}
+);
+width = 287;
+}
+);
+metricLeft = colon.ss01;
+metricRight = colon.ss01;
+userData = {
+KernOnSpecialSpacing = {
+L = "spaced-off";
+R = "spaced-off";
+};
+};
+}

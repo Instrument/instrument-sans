@@ -1,0 +1,60 @@
+{
+color = 1;
+glyphname = aacute.ss02;
+kernLeft = KO_d;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (98,0);
+ref = acutecomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (163,0);
+ref = acutecomb;
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (95,0);
+ref = acutecomb;
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (159,0);
+ref = acutecomb;
+}
+);
+width = 628;
+}
+);
+}

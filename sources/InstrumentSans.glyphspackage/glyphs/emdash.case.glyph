@@ -1,0 +1,81 @@
+{
+glyphname = emdash.case;
+kernLeft = KO_endash.case;
+kernRight = KO_endash.case;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(580,329,l),
+(580,391,l),
+(64,391,l),
+(64,329,l)
+);
+}
+);
+width = 644;
+},
+{
+background = {
+shapes = (
+{
+ref = m;
+}
+);
+};
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(806,326,l),
+(806,394,l),
+(80,394,l),
+(80,326,l)
+);
+}
+);
+width = 886;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(610,306,l),
+(610,414,l),
+(44,414,l),
+(44,306,l)
+);
+}
+);
+width = 654;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(846,305,l),
+(846,415,l),
+(60,415,l),
+(60,305,l)
+);
+}
+);
+width = 906;
+}
+);
+metricRight = "=|";
+userData = {
+KernOnSpecialSpacing = {
+L = dashes;
+R = dashes;
+};
+};
+}

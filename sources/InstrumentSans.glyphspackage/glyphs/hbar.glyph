@@ -1,0 +1,79 @@
+{
+glyphname = hbar;
+kernRight = KO_n;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = h;
+},
+{
+closed = 1;
+nodes = (
+(267,595,l),
+(267,643,l),
+(0,643,l),
+(0,595,l)
+);
+}
+);
+width = 442;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = h;
+},
+{
+closed = 1;
+nodes = (
+(335,595,l),
+(335,653,l),
+(0,653,l),
+(0,595,l)
+);
+}
+);
+width = 599;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = h;
+},
+{
+closed = 1;
+nodes = (
+(307,578,l),
+(307,671,l),
+(0,671,l),
+(0,578,l)
+);
+}
+);
+width = 462;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = h;
+},
+{
+closed = 1;
+nodes = (
+(386,578,l),
+(386,676,l),
+(0,676,l),
+(0,578,l)
+);
+}
+);
+width = 619;
+}
+);
+unicode = 295;
+}

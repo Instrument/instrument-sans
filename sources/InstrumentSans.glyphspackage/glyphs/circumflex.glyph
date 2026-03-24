@@ -1,0 +1,42 @@
+{
+glyphname = circumflex;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = circumflexcomb;
+}
+);
+width = 433;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = circumflexcomb;
+}
+);
+width = 433;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = circumflexcomb;
+}
+);
+width = 433;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = circumflexcomb;
+}
+);
+width = 433;
+}
+);
+unicode = 710;
+}

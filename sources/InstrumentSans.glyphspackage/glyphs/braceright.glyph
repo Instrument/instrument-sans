@@ -1,0 +1,57 @@
+{
+glyphname = braceright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+angle = 180;
+pos = (336,642);
+ref = braceleft;
+}
+);
+width = 336;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = 180;
+pos = (406,642);
+ref = braceleft;
+}
+);
+width = 406;
+},
+{
+layerId = m003;
+shapes = (
+{
+angle = 180;
+pos = (376,641);
+ref = braceleft;
+}
+);
+width = 376;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = 180;
+pos = (456,642);
+ref = braceleft;
+}
+);
+width = 456;
+}
+);
+metricLeft = "=|braceleft";
+metricRight = "=|braceleft";
+unicode = 125;
+userData = {
+KernOnSpecialSpacing = {
+L = parenthesis;
+};
+};
+}

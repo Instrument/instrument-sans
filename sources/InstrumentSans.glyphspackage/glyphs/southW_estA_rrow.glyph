@@ -1,0 +1,58 @@
+{
+glyphname = southWestArrow;
+layers = (
+{
+layerId = m003;
+shapes = (
+{
+angle = 135;
+pos = (803,261);
+ref = upArrow;
+}
+);
+width = 702;
+},
+{
+layerId = m01;
+shapes = (
+{
+angle = 135;
+pos = (793,279);
+ref = upArrow;
+}
+);
+width = 647;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = 135;
+pos = (853,331);
+ref = upArrow;
+}
+);
+width = 663;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = 135;
+pos = (881,286);
+ref = upArrow;
+}
+);
+width = 750;
+}
+);
+metricLeft = "=60";
+metricRight = "=60";
+unicode = 8601;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

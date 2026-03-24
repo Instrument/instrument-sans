@@ -1,0 +1,72 @@
+{
+glyphname = lcaron;
+kernLeft = KO_j;
+kernRight = KO_dcaron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = l;
+},
+{
+pos = (122,0);
+ref = caroncomb.alt;
+}
+);
+width = 225;
+},
+{
+layerId = m002;
+shapes = (
+{
+alignment = -1;
+ref = l;
+},
+{
+pos = (170,0);
+ref = caroncomb.alt;
+}
+);
+width = 285;
+},
+{
+layerId = m003;
+shapes = (
+{
+alignment = -1;
+ref = l;
+},
+{
+pos = (166,0);
+ref = caroncomb.alt;
+}
+);
+width = 340;
+},
+{
+background = {
+shapes = (
+{
+pos = (-358,0);
+ref = dcaron;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+alignment = -1;
+ref = l;
+},
+{
+pos = (200,0);
+ref = caroncomb.alt;
+}
+);
+width = 368;
+}
+);
+unicode = 318;
+}

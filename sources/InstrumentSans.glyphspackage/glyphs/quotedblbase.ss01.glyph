@@ -1,0 +1,71 @@
+{
+color = 0;
+glyphname = quotedblbase.ss01;
+kernRight = KO_quotedblbase;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (150,-634);
+ref = quoteright.ss01;
+}
+);
+width = 371;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (5,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (160,-634);
+ref = quoteright.ss01;
+}
+);
+width = 421;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (7,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (208,-634);
+ref = quoteright.ss01;
+}
+);
+width = 458;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (8,-634);
+ref = quoteright.ss01;
+},
+{
+pos = (223,-634);
+ref = quoteright.ss01;
+}
+);
+width = 518;
+}
+);
+metricLeft = quoteright;
+metricRight = quoteright;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

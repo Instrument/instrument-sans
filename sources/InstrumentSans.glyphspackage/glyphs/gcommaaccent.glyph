@@ -1,0 +1,60 @@
+{
+glyphname = gcommaaccent;
+kernLeft = KO_g;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (101,0);
+ref = commaturnedabovecomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (169,0);
+ref = commaturnedabovecomb;
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (97,0);
+ref = commaturnedabovecomb;
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (154,0);
+ref = commaturnedabovecomb;
+}
+);
+width = 628;
+}
+);
+unicode = 291;
+}

@@ -1,0 +1,60 @@
+{
+glyphname = zcaron;
+kernLeft = KO_z;
+kernRight = KO_z;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = z;
+},
+{
+pos = (-32,0);
+ref = caroncomb;
+}
+);
+width = 346;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = z;
+},
+{
+pos = (3,0);
+ref = caroncomb;
+}
+);
+width = 496;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = z;
+},
+{
+pos = (-25,0);
+ref = caroncomb;
+}
+);
+width = 399;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = z;
+},
+{
+pos = (-3,0);
+ref = caroncomb;
+}
+);
+width = 522;
+}
+);
+unicode = 382;
+}

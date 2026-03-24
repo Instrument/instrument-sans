@@ -1,0 +1,58 @@
+{
+color = 0;
+glyphname = Idieresis.ss01;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-100,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 210;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-104,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 254;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-119,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 242;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = I;
+},
+{
+pos = (-133,210);
+ref = dieresiscomb.ss01;
+}
+);
+width = 254;
+}
+);
+}

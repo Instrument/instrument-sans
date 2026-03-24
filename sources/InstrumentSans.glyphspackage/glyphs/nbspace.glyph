@@ -1,0 +1,29 @@
+{
+glyphname = nbspace;
+layers = (
+{
+layerId = m01;
+width = 150;
+},
+{
+layerId = m002;
+width = 200;
+},
+{
+layerId = m003;
+width = 140;
+},
+{
+layerId = m004;
+width = 190;
+}
+);
+metricWidth = space;
+unicode = 160;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

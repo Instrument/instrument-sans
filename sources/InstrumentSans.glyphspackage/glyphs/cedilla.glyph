@@ -1,0 +1,42 @@
+{
+glyphname = cedilla;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = cedillacomb;
+}
+);
+width = 301;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = cedillacomb;
+}
+);
+width = 301;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = cedillacomb;
+}
+);
+width = 301;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = cedillacomb;
+}
+);
+width = 301;
+}
+);
+unicode = 184;
+}

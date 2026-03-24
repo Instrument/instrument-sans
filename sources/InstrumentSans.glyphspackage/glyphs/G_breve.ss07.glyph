@@ -1,0 +1,60 @@
+{
+color = 6;
+glyphname = Gbreve.ss07;
+kernLeft = KO_O;
+kernRight = KO_G.ss07;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (58,210);
+ref = brevecomb;
+}
+);
+width = 473;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (168,210);
+ref = brevecomb;
+}
+);
+width = 765;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (52,210);
+ref = brevecomb;
+}
+);
+width = 515;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (158,210);
+ref = brevecomb;
+}
+);
+width = 776;
+}
+);
+}

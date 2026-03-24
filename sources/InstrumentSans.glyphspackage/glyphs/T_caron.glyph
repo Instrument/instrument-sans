@@ -1,0 +1,60 @@
+{
+glyphname = Tcaron;
+kernLeft = KO_T;
+kernRight = KO_T;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = T;
+},
+{
+pos = (2,210);
+ref = caroncomb;
+}
+);
+width = 414;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = T;
+},
+{
+pos = (79,210);
+ref = caroncomb;
+}
+);
+width = 648;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = T;
+},
+{
+pos = (-10,210);
+ref = caroncomb;
+}
+);
+width = 430;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = T;
+},
+{
+pos = (72,210);
+ref = caroncomb;
+}
+);
+width = 672;
+}
+);
+unicode = 356;
+}

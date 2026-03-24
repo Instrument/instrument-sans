@@ -1,0 +1,60 @@
+{
+color = 1;
+glyphname = aogonek.ss02;
+kernLeft = KO_d;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (180,0);
+ref = ogonekcomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (312,0);
+ref = ogonekcomb;
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (211,0);
+ref = ogonekcomb;
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (321,0);
+ref = ogonekcomb;
+}
+);
+width = 628;
+}
+);
+}

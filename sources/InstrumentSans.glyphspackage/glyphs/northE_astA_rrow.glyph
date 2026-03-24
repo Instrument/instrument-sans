@@ -1,0 +1,58 @@
+{
+glyphname = northEastArrow;
+layers = (
+{
+layerId = m003;
+shapes = (
+{
+angle = -45;
+pos = (-101,459);
+ref = upArrow;
+}
+);
+width = 702;
+},
+{
+layerId = m01;
+shapes = (
+{
+angle = -45;
+pos = (-146,441);
+ref = upArrow;
+}
+);
+width = 647;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = -45;
+pos = (-190,389);
+ref = upArrow;
+}
+);
+width = 663;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = -45;
+pos = (-131,430);
+ref = upArrow;
+}
+);
+width = 750;
+}
+);
+metricLeft = "=60";
+metricRight = "=60";
+unicode = 8599;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

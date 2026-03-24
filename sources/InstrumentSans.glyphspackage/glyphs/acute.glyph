@@ -1,0 +1,42 @@
+{
+glyphname = acute;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = acutecomb;
+}
+);
+width = 354;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = acutecomb;
+}
+);
+width = 354;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = acutecomb;
+}
+);
+width = 354;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = acutecomb;
+}
+);
+width = 354;
+}
+);
+unicode = 180;
+}

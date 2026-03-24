@@ -1,0 +1,52 @@
+{
+color = 0;
+glyphname = periodcentered.ss01;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-54,327);
+ref = period.ss01;
+}
+);
+width = 105;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (-70,335);
+ref = period.ss01;
+}
+);
+width = 115;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (-34,295);
+ref = period.ss01;
+}
+);
+width = 174;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (-50,290);
+ref = period.ss01;
+}
+);
+width = 185;
+}
+);
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

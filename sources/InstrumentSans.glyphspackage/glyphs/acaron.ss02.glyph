@@ -1,0 +1,60 @@
+{
+color = 1;
+glyphname = acaron.ss02;
+kernLeft = KO_d;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (19,0);
+ref = caroncomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (58,0);
+ref = caroncomb;
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (15,0);
+ref = caroncomb;
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = a.ss02;
+},
+{
+pos = (50,0);
+ref = caroncomb;
+}
+);
+width = 628;
+}
+);
+}

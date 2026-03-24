@@ -1,0 +1,60 @@
+{
+color = 2;
+glyphname = ydieresis.ss03;
+kernLeft = KO_y.ss03;
+kernRight = KO_y;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = y.ss03;
+},
+{
+pos = (3,0);
+ref = dieresiscomb;
+}
+);
+width = 388;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = y.ss03;
+},
+{
+pos = (43,0);
+ref = dieresiscomb;
+}
+);
+width = 523;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = y.ss03;
+},
+{
+pos = (-19,0);
+ref = dieresiscomb;
+}
+);
+width = 436;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = y.ss03;
+},
+{
+pos = (19,0);
+ref = dieresiscomb;
+}
+);
+width = 553;
+}
+);
+}

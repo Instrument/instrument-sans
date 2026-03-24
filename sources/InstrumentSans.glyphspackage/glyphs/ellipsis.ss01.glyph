@@ -1,0 +1,78 @@
+{
+color = 0;
+glyphname = ellipsis.ss01;
+kernLeft = KO_ellipsis;
+kernRight = KO_period;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (160,0);
+ref = period.ss01;
+},
+{
+pos = (320,0);
+ref = period.ss01;
+}
+);
+width = 533;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (200,0);
+ref = period.ss01;
+},
+{
+pos = (400,0);
+ref = period.ss01;
+}
+);
+width = 655;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (200,0);
+ref = period.ss01;
+},
+{
+pos = (400,0);
+ref = period.ss01;
+}
+);
+width = 642;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (240,0);
+ref = period.ss01;
+},
+{
+pos = (480,0);
+ref = period.ss01;
+}
+);
+width = 765;
+}
+);
+metricLeft = period.ss01;
+metricRight = period.ss01;
+}

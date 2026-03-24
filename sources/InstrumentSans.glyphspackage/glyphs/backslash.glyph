@@ -1,0 +1,100 @@
+{
+glyphname = backslash;
+layers = (
+{
+guides = (
+{
+angle = 8.0112;
+pos = (162,345);
+showMeasurement = 1;
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(159,-60,l),
+(219,-60,l),
+(105,750,l),
+(45,750,l)
+);
+}
+);
+width = 264;
+},
+{
+guides = (
+{
+angle = 17.346;
+pos = (257,345);
+showMeasurement = 1;
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(313,-60,l),
+(383,-60,l),
+(130,750,l),
+(60,750,l)
+);
+}
+);
+width = 443;
+},
+{
+guides = (
+{
+angle = 8.0357;
+pos = (211,345);
+showMeasurement = 1;
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(155,-80,l),
+(271,-80,l),
+(151,770,l),
+(35,770,l)
+);
+}
+);
+width = 306;
+},
+{
+guides = (
+{
+angle = 17.3156;
+pos = (288,345);
+showMeasurement = 1;
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(290,-80,l),
+(420,-80,l),
+(155,770,l),
+(25,770,l)
+);
+}
+);
+width = 445;
+}
+);
+unicode = 92;
+userData = {
+KernOnSpecialSpacing = {
+L = "spaced-off";
+R = "spaced-off";
+};
+};
+}

@@ -1,0 +1,57 @@
+{
+glyphname = less;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+angle = 180;
+pos = (531,742);
+ref = greater;
+}
+);
+width = 531;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = 180;
+pos = (531,742);
+ref = greater;
+}
+);
+width = 531;
+},
+{
+layerId = m003;
+shapes = (
+{
+angle = 180;
+pos = (551,742);
+ref = greater;
+}
+);
+width = 551;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = 180;
+pos = (551,742);
+ref = greater;
+}
+);
+width = 551;
+}
+);
+metricLeft = "=|greater";
+unicode = 60;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

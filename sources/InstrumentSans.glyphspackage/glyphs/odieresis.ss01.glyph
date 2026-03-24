@@ -1,0 +1,60 @@
+{
+color = 0;
+glyphname = odieresis.ss01;
+kernLeft = KO_odieresis;
+kernRight = KO_o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (11,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 432;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (61,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 584;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (-10,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 460;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (42,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 604;
+}
+);
+}

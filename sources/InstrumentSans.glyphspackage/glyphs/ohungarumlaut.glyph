@@ -1,0 +1,60 @@
+{
+glyphname = ohungarumlaut;
+kernLeft = KO_odieresis;
+kernRight = KO_o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (38,0);
+ref = hungarumlautcomb;
+}
+);
+width = 432;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (83,0);
+ref = hungarumlautcomb;
+}
+);
+width = 584;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (25,0);
+ref = hungarumlautcomb;
+}
+);
+width = 460;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (59,0);
+ref = hungarumlautcomb;
+}
+);
+width = 604;
+}
+);
+unicode = 337;
+}

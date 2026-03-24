@@ -1,0 +1,68 @@
+{
+glyphname = quotedbl;
+kernLeft = KO_quotedbl;
+kernRight = KO_quotedbl;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = quotesingle;
+},
+{
+pos = (151,0);
+ref = quotesingle;
+}
+);
+width = 347;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = quotesingle;
+},
+{
+pos = (152,0);
+ref = quotesingle;
+}
+);
+width = 384;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = quotesingle;
+},
+{
+pos = (199,0);
+ref = quotesingle;
+}
+);
+width = 413;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = quotesingle;
+},
+{
+pos = (214,0);
+ref = quotesingle;
+}
+);
+width = 482;
+}
+);
+metricRight = "=|";
+unicode = 34;
+userData = {
+KernOnName = quotedbl;
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

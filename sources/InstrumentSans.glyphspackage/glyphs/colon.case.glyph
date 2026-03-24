@@ -1,0 +1,69 @@
+{
+glyphname = colon.case;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,138);
+ref = period;
+},
+{
+pos = (0,518);
+ref = period;
+}
+);
+width = 213;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (0,131);
+ref = period;
+},
+{
+pos = (0,511);
+ref = period;
+}
+);
+width = 255;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (0,130);
+ref = period;
+},
+{
+pos = (0,466);
+ref = period;
+}
+);
+width = 242;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (0,130);
+ref = period;
+},
+{
+pos = (0,455);
+ref = period;
+}
+);
+width = 285;
+}
+);
+metricLeft = period;
+metricRight = period;
+userData = {
+KernOnSpecialSpacing = {
+L = "spaced-off";
+R = "spaced-off";
+};
+};
+}

@@ -1,0 +1,60 @@
+{
+glyphname = otilde;
+kernLeft = KO_odieresis;
+kernRight = KO_o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (7,0);
+ref = tildecomb;
+}
+);
+width = 432;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (44,0);
+ref = tildecomb;
+}
+);
+width = 584;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (-4,0);
+ref = tildecomb;
+}
+);
+width = 460;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = o;
+},
+{
+pos = (29,0);
+ref = tildecomb;
+}
+);
+width = 604;
+}
+);
+unicode = 245;
+}

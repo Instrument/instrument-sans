@@ -1,0 +1,138 @@
+{
+glyphname = bracketleft;
+kernRight = KO_bracketleft;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (10,0);
+ref = parenleft;
+}
+);
+};
+guides = (
+{
+pos = (156,-108);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(286,-108,l),
+(286,-54,l),
+(144,-54,l),
+(144,696,l),
+(286,696,l),
+(286,750,l),
+(80,750,l),
+(80,-108,l)
+);
+}
+);
+width = 336;
+},
+{
+background = {
+shapes = (
+{
+ref = parenleft;
+}
+);
+};
+guides = (
+{
+pos = (156,-108);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(346,-108,l),
+(346,-44,l),
+(164,-44,l),
+(164,686,l),
+(346,686,l),
+(346,750,l),
+(90,750,l),
+(90,-108,l)
+);
+}
+);
+width = 406;
+},
+{
+background = {
+shapes = (
+{
+ref = parenleft;
+}
+);
+};
+guides = (
+{
+pos = (156,-108);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(336,-108,l),
+(336,0,l),
+(200,0,l),
+(200,642,l),
+(336,642,l),
+(336,750,l),
+(70,750,l),
+(70,-108,l)
+);
+}
+);
+width = 376;
+},
+{
+background = {
+shapes = (
+{
+ref = parenleft;
+}
+);
+};
+guides = (
+{
+pos = (156,-108);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(406,-108,l),
+(406,10,l),
+(222,10,l),
+(222,632,l),
+(406,632,l),
+(406,750,l),
+(80,750,l),
+(80,-108,l)
+);
+}
+);
+width = 456;
+}
+);
+unicode = 91;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = parenthesis;
+};
+};
+}

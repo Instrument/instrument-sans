@@ -1,0 +1,41 @@
+{
+glyphname = periodcentered.loclCAT;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = periodcentered.ss01;
+}
+);
+width = 105;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = periodcentered.ss01;
+}
+);
+width = 115;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = periodcentered.ss01;
+}
+);
+width = 174;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = periodcentered.ss01;
+}
+);
+width = 185;
+}
+);
+}

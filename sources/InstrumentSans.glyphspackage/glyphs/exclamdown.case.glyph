@@ -1,0 +1,92 @@
+{
+glyphname = exclamdown.case;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(154,0,l),
+(142,521,l),
+(90,521,l),
+(78,0,l)
+);
+},
+{
+angle = 180;
+pos = (222,721);
+ref = period;
+}
+);
+width = 231;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(179,0,l),
+(167,510,l),
+(105,510,l),
+(93,0,l)
+);
+},
+{
+angle = 180;
+pos = (264,720);
+ref = period;
+}
+);
+width = 273;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(207,0,l),
+(185,466,l),
+(73,466,l),
+(51,0,l)
+);
+},
+{
+angle = 180;
+pos = (250,720);
+ref = period;
+}
+);
+width = 258;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(236,0,l),
+(214,446,l),
+(92,446,l),
+(70,0,l)
+);
+},
+{
+angle = 180;
+pos = (296,720);
+ref = period;
+}
+);
+width = 306;
+}
+);
+metricLeft = "=|exclam";
+metricRight = "=|exclam";
+userData = {
+KernOnSpecialSpacing = {
+R = "spaced-off";
+};
+};
+}

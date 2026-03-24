@@ -1,0 +1,42 @@
+{
+glyphname = breve;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = brevecomb;
+}
+);
+width = 408;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = brevecomb;
+}
+);
+width = 408;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = brevecomb;
+}
+);
+width = 408;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = brevecomb;
+}
+);
+width = 408;
+}
+);
+unicode = 728;
+}

@@ -1,0 +1,59 @@
+{
+glyphname = racute;
+kernLeft = KO_idotless;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = r;
+},
+{
+pos = (32,0);
+ref = acutecomb;
+}
+);
+width = 276;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = r;
+},
+{
+pos = (75,0);
+ref = acutecomb;
+}
+);
+width = 375;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = r;
+},
+{
+pos = (23,0);
+ref = acutecomb;
+}
+);
+width = 312;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = r;
+},
+{
+pos = (62,0);
+ref = acutecomb;
+}
+);
+width = 398;
+}
+);
+unicode = 341;
+}

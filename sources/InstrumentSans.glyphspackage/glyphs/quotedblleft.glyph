@@ -1,0 +1,106 @@
+{
+glyphname = quotedblleft;
+kernLeft = KO_quotedblleft.ss01;
+kernRight = KO_quotedblleft.ss01;
+layers = (
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (150,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+pos = (150,0);
+ref = quoteleft;
+},
+{
+ref = quoteleft;
+}
+);
+width = 363;
+},
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (155,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = m002;
+shapes = (
+{
+pos = (154,0);
+ref = quoteleft;
+},
+{
+ref = quoteleft;
+}
+);
+width = 409;
+},
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (199,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+pos = (200,0);
+ref = quoteleft;
+},
+{
+ref = quoteleft;
+}
+);
+width = 442;
+},
+{
+background = {
+shapes = (
+{
+ref = quoteleft.ss01;
+},
+{
+pos = (216,0);
+ref = quoteleft.ss01;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+pos = (217,0);
+ref = quoteleft;
+},
+{
+ref = quoteleft;
+}
+);
+width = 502;
+}
+);
+metricLeft = "=|quoteright";
+metricRight = "=|quoteright";
+unicode = 8220;
+}

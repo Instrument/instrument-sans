@@ -1,0 +1,55 @@
+{
+glyphname = less.tf;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+angle = 180;
+pos = (531,742);
+ref = greater;
+}
+);
+width = 500;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = 180;
+pos = (531,742);
+ref = greater;
+}
+);
+width = 600;
+},
+{
+layerId = m003;
+shapes = (
+{
+angle = 180;
+pos = (551,742);
+ref = greater;
+}
+);
+width = 500;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = 180;
+pos = (551,742);
+ref = greater;
+}
+);
+width = 600;
+}
+);
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

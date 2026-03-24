@@ -1,0 +1,60 @@
+{
+glyphname = Eogonek;
+kernLeft = KO_B;
+kernRight = KO_E;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (121,0);
+ref = ogonekcomb;
+}
+);
+width = 415;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (324,0);
+ref = ogonekcomb;
+}
+);
+width = 638;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (118,0);
+ref = ogonekcomb;
+}
+);
+width = 420;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (299,0);
+ref = ogonekcomb;
+}
+);
+width = 626;
+}
+);
+unicode = 280;
+}

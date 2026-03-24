@@ -1,0 +1,60 @@
+{
+color = 4;
+glyphname = Rcommaaccent.ss05;
+kernLeft = KO_B;
+kernRight = KO_R;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (107,0);
+ref = commaaccentcomb;
+}
+);
+width = 430;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (218,0);
+ref = commaaccentcomb;
+}
+);
+width = 648;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (96,0);
+ref = commaaccentcomb;
+}
+);
+width = 466;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = R.ss05;
+},
+{
+pos = (191,0);
+ref = commaaccentcomb;
+}
+);
+width = 662;
+}
+);
+}

@@ -1,0 +1,60 @@
+{
+glyphname = Aring;
+kernLeft = KO_A;
+kernRight = KO_A;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (56,210);
+ref = ringcomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (196,210);
+ref = ringcomb;
+}
+);
+width = 728;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (77,210);
+ref = ringcomb;
+}
+);
+width = 490;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (200,210);
+ref = ringcomb;
+}
+);
+width = 736;
+}
+);
+unicode = 197;
+}

@@ -1,0 +1,61 @@
+{
+glyphname = bullet.case;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (-214,180);
+ref = period;
+scale = (4.5,4.5);
+}
+);
+width = 531;
+},
+{
+layerId = m002;
+shapes = (
+{
+alignment = -1;
+pos = (-342,109);
+ref = period;
+scale = (5.5,5.5);
+}
+);
+width = 718;
+},
+{
+layerId = m003;
+shapes = (
+{
+alignment = -1;
+pos = (-101,110);
+ref = period;
+scale = (3.4,3.4);
+}
+);
+width = 621;
+},
+{
+layerId = m004;
+shapes = (
+{
+alignment = -1;
+pos = (-156,74);
+ref = period;
+scale = (3.6,3.6);
+}
+);
+width = 714;
+}
+);
+metricLeft = period;
+metricRight = period;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

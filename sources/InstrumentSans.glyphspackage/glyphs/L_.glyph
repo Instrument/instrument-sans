@@ -1,0 +1,225 @@
+{
+glyphname = L;
+kernRight = KO_L;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (208,0);
+},
+{
+name = center;
+pos = (188,360);
+},
+{
+name = top;
+pos = (105,720);
+},
+{
+name = topright;
+pos = (268,720);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(140,0,l),
+(140,720,l),
+(70,720,l),
+(70,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(335,0,l),
+(335,62,l),
+(112,62,l),
+(112,0,l)
+);
+}
+);
+width = 375;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (331,0);
+},
+{
+name = center;
+pos = (294,360);
+},
+{
+name = top;
+pos = (126,720);
+},
+{
+name = topright;
+pos = (390,720);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(168,0,l),
+(168,720,l),
+(86,720,l),
+(86,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(538,0,l),
+(538,72,l),
+(128,72,l),
+(128,0,l)
+);
+}
+);
+width = 588;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (208,0);
+},
+{
+name = center;
+pos = (195,360);
+},
+{
+name = top;
+pos = (119,720);
+},
+{
+name = topright;
+pos = (264,720);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(192,0,l),
+(192,720,l),
+(50,720,l),
+(50,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(358,0,l),
+(358,120,l),
+(122,120,l),
+(122,0,l)
+);
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(192,0,l),
+(192,720,l),
+(50,720,l),
+(50,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(358,0,l),
+(358,110,l),
+(122,110,l),
+(122,0,l)
+);
+}
+);
+width = 390;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (314,0);
+},
+{
+name = center;
+pos = (297,360);
+},
+{
+name = top;
+pos = (127,720);
+},
+{
+name = topright;
+pos = (360,720);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(204,0,l),
+(204,720,l),
+(50,720,l),
+(50,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(550,0,l),
+(550,128,l),
+(122,128,l),
+(122,0,l)
+);
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(204,0,l),
+(204,720,l),
+(50,720,l),
+(50,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(550,0,l),
+(550,118,l),
+(122,118,l),
+(122,0,l)
+);
+}
+);
+width = 590;
+}
+);
+unicode = 76;
+userData = {
+KernOnName = L;
+KernOnSpecialSpacing = {
+L = NoKerning;
+};
+};
+}

@@ -1,0 +1,62 @@
+{
+glyphname = icircumflex;
+kernLeft = KO_icircumflex;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-109,0);
+ref = circumflexcomb;
+}
+);
+width = 196;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-125,0);
+ref = circumflexcomb;
+}
+);
+width = 240;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-112,0);
+ref = circumflexcomb;
+}
+);
+width = 226;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-129,0);
+ref = circumflexcomb;
+}
+);
+width = 270;
+}
+);
+unicode = 238;
+userData = {
+KernOnName = icircumflex;
+};
+}

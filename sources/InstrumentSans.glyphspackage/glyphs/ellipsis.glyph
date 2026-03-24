@@ -1,0 +1,136 @@
+{
+glyphname = ellipsis;
+layers = (
+{
+background = {
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (160,0);
+ref = period.ss01;
+},
+{
+pos = (320,0);
+ref = period.ss01;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (160,0);
+ref = period;
+},
+{
+pos = (320,0);
+ref = period;
+}
+);
+width = 533;
+},
+{
+background = {
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (200,0);
+ref = period.ss01;
+},
+{
+pos = (400,0);
+ref = period.ss01;
+}
+);
+};
+layerId = m002;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (200,0);
+ref = period;
+},
+{
+pos = (400,0);
+ref = period;
+}
+);
+width = 655;
+},
+{
+background = {
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (200,0);
+ref = period.ss01;
+},
+{
+pos = (400,0);
+ref = period.ss01;
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (200,0);
+ref = period;
+},
+{
+pos = (400,0);
+ref = period;
+}
+);
+width = 642;
+},
+{
+background = {
+shapes = (
+{
+ref = period.ss01;
+},
+{
+pos = (240,0);
+ref = period.ss01;
+},
+{
+pos = (480,0);
+ref = period.ss01;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+ref = period;
+},
+{
+pos = (240,0);
+ref = period;
+},
+{
+pos = (480,0);
+ref = period;
+}
+);
+width = 765;
+}
+);
+metricLeft = period;
+metricRight = period;
+unicode = 8230;
+}

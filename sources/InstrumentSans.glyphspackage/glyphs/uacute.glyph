@@ -1,0 +1,60 @@
+{
+glyphname = uacute;
+kernLeft = KO_u;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (91,0);
+ref = acutecomb;
+}
+);
+width = 434;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (155,0);
+ref = acutecomb;
+}
+);
+width = 589;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (82,0);
+ref = acutecomb;
+}
+);
+width = 454;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (151,0);
+ref = acutecomb;
+}
+);
+width = 611;
+}
+);
+unicode = 250;
+}

@@ -1,0 +1,60 @@
+{
+glyphname = Atilde;
+kernLeft = KO_A;
+kernRight = KO_A;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (15,210);
+ref = tildecomb;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (116,210);
+ref = tildecomb;
+}
+);
+width = 728;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (11,210);
+ref = tildecomb;
+}
+);
+width = 490;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = A;
+},
+{
+pos = (95,210);
+ref = tildecomb;
+}
+);
+width = 736;
+}
+);
+unicode = 195;
+}

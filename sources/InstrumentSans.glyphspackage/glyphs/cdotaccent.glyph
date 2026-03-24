@@ -1,0 +1,60 @@
+{
+glyphname = cdotaccent;
+kernLeft = KO_e;
+kernRight = KO_c;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (103,0);
+ref = dotaccentcomb;
+}
+);
+width = 384;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (177,0);
+ref = dotaccentcomb;
+}
+);
+width = 533;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (87,0);
+ref = dotaccentcomb;
+}
+);
+width = 418;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (155,0);
+ref = dotaccentcomb;
+}
+);
+width = 562;
+}
+);
+unicode = 267;
+}

@@ -1,0 +1,56 @@
+{
+glyphname = bracketright.case;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+angle = 180;
+pos = (336,720);
+ref = bracketleft.case;
+}
+);
+width = 336;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = 180;
+pos = (406,720);
+ref = bracketleft.case;
+}
+);
+width = 406;
+},
+{
+layerId = m003;
+shapes = (
+{
+angle = 180;
+pos = (376,720);
+ref = bracketleft.case;
+}
+);
+width = 376;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = 180;
+pos = (456,720);
+ref = bracketleft.case;
+}
+);
+width = 456;
+}
+);
+metricLeft = "=|bracketleft";
+metricRight = "=|bracketleft";
+userData = {
+KernOnSpecialSpacing = {
+R = NoKerning;
+};
+};
+}

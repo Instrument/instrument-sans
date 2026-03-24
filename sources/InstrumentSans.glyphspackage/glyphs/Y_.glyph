@@ -1,0 +1,225 @@
+{
+glyphname = Y;
+kernLeft = KO_Y;
+kernRight = KO_Y;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (226,0);
+},
+{
+name = top;
+pos = (226,720);
+},
+{
+name = topleft;
+pos = (20,720);
+}
+);
+guides = (
+{
+angle = 24.9924;
+pos = (102,528);
+showMeasurement = 1;
+},
+{
+angle = -24.9924;
+pos = (351,528);
+showMeasurement = 1;
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(261,0,l),
+(261,336,l),
+(440,720,l),
+(369,720,l),
+(216,384,l),
+(244,384,l),
+(90,720,l),
+(12,720,l),
+(191,336,l),
+(191,0,l)
+);
+}
+);
+width = 452;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (338,0);
+},
+{
+name = top;
+pos = (338,720);
+},
+{
+name = topleft;
+pos = (20,720);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(379,0,l),
+(379,326,l),
+(652,720,l),
+(560,720,l),
+(323,374,l),
+(361,374,l),
+(124,720,l),
+(24,720,l),
+(297,326,l),
+(297,0,l)
+);
+}
+);
+width = 676;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (253,0);
+},
+{
+name = top;
+pos = (253,720);
+},
+{
+name = topleft;
+pos = (20,720);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(324,0,l),
+(324,316,l),
+(498,720,l),
+(362,720,l),
+(217,364,l),
+(310,364,l),
+(164,720,l),
+(8,720,l),
+(182,316,l),
+(182,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 22.7965;
+pos = (95,513);
+showMeasurement = 1;
+},
+{
+angle = -22.7965;
+pos = (411,513);
+showMeasurement = 1;
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(324,0,l),
+(324,306,l),
+(498,720,l),
+(362,720,l),
+(229,344,l),
+(298,344,l),
+(164,720,l),
+(8,720,l),
+(182,306,l),
+(182,0,l)
+);
+}
+);
+width = 506;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (356,0);
+},
+{
+name = top;
+pos = (356,720);
+},
+{
+name = topleft;
+pos = (20,720);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(433,0,l),
+(433,311,l),
+(701,720,l),
+(532,720,l),
+(307,359,l),
+(422,359,l),
+(196,720,l),
+(11,720,l),
+(279,311,l),
+(279,0,l)
+);
+}
+);
+};
+guides = (
+{
+angle = 31.9934;
+pos = (145,506);
+showMeasurement = 1;
+},
+{
+angle = -31.9934;
+pos = (567,506);
+showMeasurement = 1;
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(433,0,l),
+(433,291,l),
+(701,720,l),
+(532,720,l),
+(321,339,l),
+(408,339,l),
+(196,720,l),
+(11,720,l),
+(279,291,l),
+(279,0,l)
+);
+}
+);
+width = 712;
+}
+);
+unicode = 89;
+userData = {
+KernOnName = Y;
+};
+}

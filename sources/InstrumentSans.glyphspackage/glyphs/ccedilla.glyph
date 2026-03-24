@@ -1,0 +1,60 @@
+{
+glyphname = ccedilla;
+kernLeft = KO_e;
+kernRight = KO_c;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (44,0);
+ref = cedillacomb;
+}
+);
+width = 384;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (91,0);
+ref = cedillacomb;
+}
+);
+width = 533;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (41,0);
+ref = cedillacomb;
+}
+);
+width = 418;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = c;
+},
+{
+pos = (80,0);
+ref = cedillacomb;
+}
+);
+width = 562;
+}
+);
+unicode = 231;
+}

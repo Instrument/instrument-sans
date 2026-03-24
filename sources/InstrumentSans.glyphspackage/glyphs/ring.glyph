@@ -1,0 +1,42 @@
+{
+glyphname = ring;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = ringcomb;
+}
+);
+width = 335;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = ringcomb;
+}
+);
+width = 335;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = ringcomb;
+}
+);
+width = 335;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = ringcomb;
+}
+);
+width = 335;
+}
+);
+unicode = 730;
+}

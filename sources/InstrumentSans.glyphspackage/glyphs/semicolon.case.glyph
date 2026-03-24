@@ -1,0 +1,84 @@
+{
+glyphname = semicolon.case;
+layers = (
+{
+guides = (
+{
+pos = (197,614);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (0,138);
+ref = comma;
+},
+{
+pos = (0,518);
+ref = period;
+}
+);
+width = 213;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (0,131);
+ref = comma;
+},
+{
+pos = (0,511);
+ref = period;
+}
+);
+width = 255;
+},
+{
+background = {
+shapes = (
+{
+pos = (-1,0);
+ref = colon.ss01;
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+pos = (0,130);
+ref = comma;
+},
+{
+pos = (0,466);
+ref = period;
+}
+);
+width = 242;
+},
+{
+background = {
+shapes = (
+{
+pos = (-1,0);
+ref = colon.ss01;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+pos = (0,130);
+ref = comma;
+},
+{
+pos = (0,455);
+ref = period;
+}
+);
+width = 285;
+}
+);
+metricLeft = colon;
+metricRight = colon;
+}

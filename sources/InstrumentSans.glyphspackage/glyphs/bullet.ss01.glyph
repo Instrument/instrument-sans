@@ -1,0 +1,58 @@
+{
+color = 0;
+glyphname = bullet.ss01;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-20,295);
+ref = period.ss01;
+scale = (1.5,1.5);
+}
+);
+width = 279;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (-29,299);
+ref = period.ss01;
+scale = (1.5,1.5);
+}
+);
+width = 324;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (-6,252);
+ref = period.ss01;
+scale = (1.4,1.4);
+}
+);
+width = 327;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (-10,245);
+ref = period.ss01;
+scale = (1.4,1.4);
+}
+);
+width = 379;
+}
+);
+metricLeft = period;
+metricRight = period;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

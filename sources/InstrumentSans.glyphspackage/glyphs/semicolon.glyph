@@ -1,0 +1,77 @@
+{
+glyphname = semicolon;
+kernLeft = KO_colon.ss01;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = comma;
+},
+{
+pos = (0,380);
+ref = period;
+}
+);
+width = 213;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = comma;
+},
+{
+pos = (0,380);
+ref = period;
+}
+);
+width = 255;
+},
+{
+background = {
+shapes = (
+{
+pos = (-1,0);
+ref = colon.ss01;
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+ref = comma;
+},
+{
+pos = (0,336);
+ref = period;
+}
+);
+width = 242;
+},
+{
+background = {
+shapes = (
+{
+pos = (-1,0);
+ref = colon.ss01;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+ref = comma;
+},
+{
+pos = (0,325);
+ref = period;
+}
+);
+width = 285;
+}
+);
+metricLeft = colon;
+metricRight = colon;
+unicode = 59;
+}

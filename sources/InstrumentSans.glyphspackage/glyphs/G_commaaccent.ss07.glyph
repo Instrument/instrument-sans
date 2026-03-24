@@ -1,0 +1,60 @@
+{
+color = 6;
+glyphname = Gcommaaccent.ss07;
+kernLeft = KO_O;
+kernRight = KO_G.ss07;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (138,0);
+ref = commaaccentcomb;
+}
+);
+width = 473;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (275,0);
+ref = commaaccentcomb;
+}
+);
+width = 765;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (129,0);
+ref = commaaccentcomb;
+}
+);
+width = 515;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = G.ss07;
+},
+{
+pos = (247,0);
+ref = commaaccentcomb;
+}
+);
+width = 776;
+}
+);
+}

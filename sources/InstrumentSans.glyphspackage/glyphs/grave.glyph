@@ -1,0 +1,42 @@
+{
+glyphname = grave;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = gravecomb;
+}
+);
+width = 354;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = gravecomb;
+}
+);
+width = 354;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = gravecomb;
+}
+);
+width = 354;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = gravecomb;
+}
+);
+width = 354;
+}
+);
+unicode = 96;
+}

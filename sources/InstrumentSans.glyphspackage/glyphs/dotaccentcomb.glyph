@@ -1,0 +1,127 @@
+{
+glyphname = dotaccentcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (102,510);
+},
+{
+name = top;
+pos = (102,720);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(130,604,o),
+(151,626,o),
+(151,655,cs),
+(151,684,o),
+(130,705,o),
+(102,705,cs),
+(74,705,o),
+(52,684,o),
+(52,655,cs),
+(52,626,o),
+(74,604,o),
+(102,604,cs)
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(144,634,l),
+(144,720,l),
+(60,720,l),
+(60,634,l)
+);
+}
+);
+width = 204;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (106,510);
+},
+{
+name = top;
+pos = (106,720);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(152,626,l),
+(152,720,l),
+(60,720,l),
+(60,626,l)
+);
+}
+);
+width = 212;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (132,510);
+},
+{
+name = top;
+pos = (132,720);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(204,573,l),
+(204,720,l),
+(60,720,l),
+(60,573,l)
+);
+}
+);
+width = 264;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (140,510);
+},
+{
+name = top;
+pos = (140,740);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(220,578,l),
+(220,740,l),
+(60,740,l),
+(60,578,l)
+);
+}
+);
+width = 280;
+}
+);
+unicode = 775;
+}

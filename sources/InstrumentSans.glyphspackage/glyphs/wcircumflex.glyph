@@ -1,0 +1,60 @@
+{
+glyphname = wcircumflex;
+kernLeft = KO_w;
+kernRight = KO_w;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (96,0);
+ref = circumflexcomb;
+}
+);
+width = 605;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (139,0);
+ref = circumflexcomb;
+}
+);
+width = 767;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (109,0);
+ref = circumflexcomb;
+}
+);
+width = 668;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (144,0);
+ref = circumflexcomb;
+}
+);
+width = 816;
+}
+);
+unicode = 373;
+}

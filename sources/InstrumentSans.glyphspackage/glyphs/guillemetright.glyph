@@ -1,0 +1,60 @@
+{
+glyphname = guillemetright;
+kernLeft = KO_guillemetright;
+kernRight = KO_guillemetright;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+angle = 180;
+pos = (414,502);
+ref = guillemetleft;
+}
+);
+width = 414;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = 180;
+pos = (494,502);
+ref = guillemetleft;
+}
+);
+width = 494;
+},
+{
+layerId = m003;
+shapes = (
+{
+angle = 180;
+pos = (464,502);
+ref = guillemetleft;
+}
+);
+width = 464;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = 180;
+pos = (574,502);
+ref = guillemetleft;
+}
+);
+width = 574;
+}
+);
+metricLeft = "=|guillemetleft";
+metricRight = "=|guillemetleft";
+unicode = 187;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

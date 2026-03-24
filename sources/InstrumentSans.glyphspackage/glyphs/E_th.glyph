@@ -1,0 +1,81 @@
+{
+glyphname = Eth;
+kernRight = KO_D;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = D;
+},
+{
+closed = 1;
+nodes = (
+(267,331,l),
+(267,389,l),
+(0,389,l),
+(0,331,l)
+);
+}
+);
+width = 496;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = D;
+},
+{
+closed = 1;
+nodes = (
+(377,326,l),
+(377,394,l),
+(0,394,l),
+(0,326,l)
+);
+}
+);
+width = 752;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (10,0);
+ref = D;
+},
+{
+closed = 1;
+nodes = (
+(287,307,l),
+(287,417,l),
+(10,417,l),
+(10,307,l)
+);
+}
+);
+width = 541;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (20,0);
+ref = D;
+},
+{
+closed = 1;
+nodes = (
+(397,302,l),
+(397,422,l),
+(10,422,l),
+(10,302,l)
+);
+}
+);
+width = 772;
+}
+);
+unicode = 208;
+}

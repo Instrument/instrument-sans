@@ -1,0 +1,60 @@
+{
+glyphname = scaron;
+kernLeft = KO_s;
+kernRight = KO_s;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = s;
+},
+{
+pos = (-42,0);
+ref = caroncomb;
+}
+);
+width = 326;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = s;
+},
+{
+pos = (-4,0);
+ref = caroncomb;
+}
+);
+width = 473;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = s;
+},
+{
+pos = (-41,0);
+ref = caroncomb;
+}
+);
+width = 367;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = s;
+},
+{
+pos = (-12,0);
+ref = caroncomb;
+}
+);
+width = 504;
+}
+);
+unicode = 353;
+}

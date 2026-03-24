@@ -1,0 +1,60 @@
+{
+glyphname = Ubreve;
+kernLeft = KO_U;
+kernRight = KO_U;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (45,210);
+ref = brevecomb;
+}
+);
+width = 476;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (131,210);
+ref = brevecomb;
+}
+);
+width = 712;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (34,210);
+ref = brevecomb;
+}
+);
+width = 498;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = U;
+},
+{
+pos = (116,210);
+ref = brevecomb;
+}
+);
+width = 700;
+}
+);
+unicode = 364;
+}

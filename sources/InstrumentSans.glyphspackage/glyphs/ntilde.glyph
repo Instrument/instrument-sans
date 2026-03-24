@@ -1,0 +1,60 @@
+{
+glyphname = ntilde;
+kernLeft = KO_idotless;
+kernRight = KO_n;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (26,0);
+ref = tildecomb;
+}
+);
+width = 442;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (82,0);
+ref = tildecomb;
+}
+);
+width = 599;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (11,0);
+ref = tildecomb;
+}
+);
+width = 462;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = n;
+},
+{
+pos = (58,0);
+ref = tildecomb;
+}
+);
+width = 619;
+}
+);
+unicode = 241;
+}

@@ -1,0 +1,60 @@
+{
+glyphname = wdieresis;
+kernLeft = KO_w;
+kernRight = KO_w;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (106,0);
+ref = dieresiscomb;
+}
+);
+width = 605;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (163,0);
+ref = dieresiscomb;
+}
+);
+width = 767;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (99,0);
+ref = dieresiscomb;
+}
+);
+width = 668;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (153,0);
+ref = dieresiscomb;
+}
+);
+width = 816;
+}
+);
+unicode = 7813;
+}

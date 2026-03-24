@@ -1,0 +1,46 @@
+{
+glyphname = periodcentered;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-61,327);
+ref = period;
+}
+);
+width = 91;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (-76,335);
+ref = period;
+}
+);
+width = 103;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (-42,295);
+ref = period;
+}
+);
+width = 158;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (-60,290);
+ref = period;
+}
+);
+width = 165;
+}
+);
+unicode = 183;
+}

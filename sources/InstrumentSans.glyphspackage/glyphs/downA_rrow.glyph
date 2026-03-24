@@ -1,0 +1,58 @@
+{
+glyphname = downArrow;
+layers = (
+{
+layerId = m003;
+shapes = (
+{
+pos = (0,720);
+ref = upArrow;
+scale = (1,-1);
+}
+);
+width = 780;
+},
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,720);
+ref = upArrow;
+scale = (1,-1);
+}
+);
+width = 780;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (0,720);
+ref = upArrow;
+scale = (1,-1);
+}
+);
+width = 780;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (0,720);
+ref = upArrow;
+scale = (1,-1);
+}
+);
+width = 820;
+}
+);
+metricLeft = "=60";
+metricRight = "=60";
+unicode = 8595;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

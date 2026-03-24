@@ -1,0 +1,148 @@
+{
+glyphname = hungarumlautcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (178,510);
+},
+{
+name = top;
+pos = (178,740);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(203,740,l),
+(122,740,l),
+(60,583,l),
+(109,583,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(355,740,l),
+(274,740,l),
+(212,583,l),
+(261,583,l)
+);
+}
+);
+width = 415;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (209,510);
+},
+{
+name = top;
+pos = (209,740);
+}
+);
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(209,740,l),
+(113,740,l),
+(60,583,l),
+(126,583,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(409,740,l),
+(313,740,l),
+(260,583,l),
+(326,583,l)
+);
+}
+);
+width = 469;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (205,510);
+},
+{
+name = top;
+pos = (205,740);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(230,740,l),
+(92,740,l),
+(60,583,l),
+(158,583,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(413,740,l),
+(275,740,l),
+(243,583,l),
+(341,583,l)
+);
+}
+);
+width = 473;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (243,510);
+},
+{
+name = top;
+pos = (243,740);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(287,740,l),
+(119,740,l),
+(60,583,l),
+(172,583,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(507,740,l),
+(339,740,l),
+(280,583,l),
+(392,583,l)
+);
+}
+);
+width = 567;
+}
+);
+unicode = 779;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

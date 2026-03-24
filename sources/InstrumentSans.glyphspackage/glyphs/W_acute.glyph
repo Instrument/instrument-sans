@@ -1,0 +1,60 @@
+{
+glyphname = Wacute;
+kernLeft = KO_W;
+kernRight = KO_W;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = W;
+},
+{
+pos = (185,210);
+ref = acutecomb;
+}
+);
+width = 622;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = W;
+},
+{
+pos = (405,210);
+ref = acutecomb;
+}
+);
+width = 1089;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = W;
+},
+{
+pos = (195,210);
+ref = acutecomb;
+}
+);
+width = 679;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = W;
+},
+{
+pos = (388,210);
+ref = acutecomb;
+}
+);
+width = 1086;
+}
+);
+unicode = 7810;
+}

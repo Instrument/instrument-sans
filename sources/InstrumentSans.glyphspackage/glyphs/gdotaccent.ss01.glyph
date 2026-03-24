@@ -1,0 +1,60 @@
+{
+color = 0;
+glyphname = gdotaccent.ss01;
+kernLeft = KO_g;
+kernRight = KO_u;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (104,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 448;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (171,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 606;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (89,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 479;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = g;
+},
+{
+pos = (144,0);
+ref = dotaccentcomb.ss01;
+}
+);
+width = 628;
+}
+);
+}

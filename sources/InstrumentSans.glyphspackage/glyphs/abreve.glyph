@@ -1,0 +1,60 @@
+{
+glyphname = abreve;
+kernLeft = KO_agrave;
+kernRight = KO_a;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (2,0);
+ref = brevecomb;
+}
+);
+width = 389;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (42,0);
+ref = brevecomb;
+}
+);
+width = 533;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (-6,0);
+ref = brevecomb;
+}
+);
+width = 418;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (60,0);
+ref = brevecomb;
+}
+);
+width = 571;
+}
+);
+unicode = 259;
+}

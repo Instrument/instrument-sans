@@ -1,0 +1,60 @@
+{
+glyphname = ecircumflex;
+kernLeft = KO_odieresis;
+kernRight = KO_ecaron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (6,0);
+ref = circumflexcomb;
+}
+);
+width = 402;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (48,0);
+ref = circumflexcomb;
+}
+);
+width = 564;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (6,0);
+ref = circumflexcomb;
+}
+);
+width = 440;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (33,0);
+ref = circumflexcomb;
+}
+);
+width = 574;
+}
+);
+unicode = 234;
+}

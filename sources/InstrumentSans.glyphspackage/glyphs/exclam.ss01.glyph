@@ -1,0 +1,120 @@
+{
+color = 0;
+glyphname = exclam.ss01;
+kernLeft = KO_exclam;
+kernRight = KO_exclam;
+layers = (
+{
+guides = (
+{
+angle = 90;
+pos = (64,192);
+},
+{
+angle = 90;
+pos = (169,192);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(143,200,l),
+(155,740,l),
+(79,740,l),
+(91,200,l)
+);
+},
+{
+pos = (10,0);
+ref = period.ss01;
+}
+);
+width = 233;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(168,210,l),
+(180,740,l),
+(94,740,l),
+(106,210,l)
+);
+},
+{
+pos = (10,0);
+ref = period.ss01;
+}
+);
+width = 275;
+},
+{
+guides = (
+{
+angle = 90;
+pos = (64,192);
+},
+{
+angle = 90;
+pos = (169,192);
+}
+);
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(187,254,l),
+(209,740,l),
+(53,740,l),
+(75,254,l)
+);
+},
+{
+pos = (10,0);
+ref = period.ss01;
+}
+);
+width = 262;
+},
+{
+guides = (
+{
+angle = 90;
+pos = (64,192);
+},
+{
+angle = 90;
+pos = (169,192);
+}
+);
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(213,274,l),
+(235,740,l),
+(69,740,l),
+(91,274,l)
+);
+},
+{
+pos = (10,0);
+ref = period.ss01;
+}
+);
+width = 305;
+}
+);
+userData = {
+KernOnName = exclam;
+KernOnSpecialSpacing = {
+L = "spaced-off";
+};
+};
+}

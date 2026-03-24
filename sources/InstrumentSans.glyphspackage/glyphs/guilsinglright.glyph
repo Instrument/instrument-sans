@@ -1,0 +1,144 @@
+{
+glyphname = guilsinglright;
+kernLeft = KO_guillemetright;
+kernRight = KO_guillemetright;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(110,78,l),
+(234,251,l),
+(110,424,l),
+(86,424,l),
+(164,251,l),
+(86,78,l)
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(219,251,l),
+(117,434,l),
+(55,434,l),
+(153,251,l),
+(55,68,l),
+(117,68,l)
+);
+}
+);
+width = 264;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(180,78,l),
+(304,251,l),
+(180,424,l),
+(156,424,l),
+(234,251,l),
+(156,78,l)
+);
+}
+);
+};
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(279,251,l),
+(147,434,l),
+(65,434,l),
+(193,251,l),
+(65,68,l),
+(147,68,l)
+);
+}
+);
+width = 334;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(140,78,l),
+(264,251,l),
+(140,424,l),
+(116,424,l),
+(194,251,l),
+(116,78,l)
+);
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(259,251,l),
+(157,434,l),
+(45,434,l),
+(143,251,l),
+(45,68,l),
+(157,68,l)
+);
+}
+);
+width = 294;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(220,78,l),
+(344,251,l),
+(220,424,l),
+(196,424,l),
+(274,251,l),
+(196,78,l)
+);
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(329,251,l),
+(197,434,l),
+(55,434,l),
+(183,251,l),
+(55,68,l),
+(197,68,l)
+);
+}
+);
+width = 374;
+}
+);
+metricLeft = "=|guilsinglleft";
+metricRight = "=|guilsinglleft";
+unicode = 8250;
+userData = {
+KernOnSpecialSpacing = {
+L = quotes;
+R = quotes;
+};
+};
+}

@@ -1,0 +1,64 @@
+{
+glyphname = quotesinglbase;
+kernRight = KO_quotedblbase.ss01;
+layers = (
+{
+guides = (
+{
+pos = (156,116);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (-7,0);
+ref = comma;
+}
+);
+width = 207;
+},
+{
+guides = (
+{
+pos = (117,116);
+}
+);
+layerId = m002;
+shapes = (
+{
+pos = (-6,0);
+ref = comma;
+}
+);
+width = 248;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (-1,-42);
+ref = comma;
+}
+);
+width = 241;
+},
+{
+guides = (
+{
+pos = (-2,-634);
+}
+);
+layerId = m004;
+shapes = (
+{
+pos = (-2,-48);
+ref = comma;
+}
+);
+width = 283;
+}
+);
+metricLeft = quoteright;
+metricRight = quoteright;
+unicode = 8218;
+}

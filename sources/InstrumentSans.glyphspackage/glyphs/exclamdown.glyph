@@ -1,0 +1,88 @@
+{
+glyphname = exclamdown;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(154,-205,l),
+(142,311,l),
+(90,311,l),
+(78,-205,l)
+);
+},
+{
+angle = 180;
+pos = (222,510);
+ref = period;
+}
+);
+width = 231;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(179,-205,l),
+(167,300,l),
+(105,300,l),
+(93,-205,l)
+);
+},
+{
+angle = 180;
+pos = (264,510);
+ref = period;
+}
+);
+width = 273;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(207,-203,l),
+(185,256,l),
+(73,256,l),
+(51,-203,l)
+);
+},
+{
+angle = 180;
+pos = (250,510);
+ref = period;
+}
+);
+width = 258;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(236,-205,l),
+(214,236,l),
+(92,236,l),
+(70,-205,l)
+);
+},
+{
+angle = 180;
+pos = (296,510);
+ref = period;
+}
+);
+width = 306;
+}
+);
+metricLeft = "=|exclam";
+metricRight = "=|exclam";
+unicode = 161;
+}

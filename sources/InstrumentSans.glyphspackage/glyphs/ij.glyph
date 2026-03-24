@@ -1,0 +1,60 @@
+{
+glyphname = ij;
+kernLeft = KO_i;
+kernRight = KO_j;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = i;
+},
+{
+pos = (196,0);
+ref = j;
+}
+);
+width = 392;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = i;
+},
+{
+pos = (237,0);
+ref = j;
+}
+);
+width = 477;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = i;
+},
+{
+pos = (226,0);
+ref = j;
+}
+);
+width = 452;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = i;
+},
+{
+pos = (258,0);
+ref = j;
+}
+);
+width = 528;
+}
+);
+unicode = 307;
+}

@@ -1,0 +1,106 @@
+{
+glyphname = Hbar;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(500,546,l),
+(500,604,l),
+(0,604,l),
+(0,546,l)
+);
+}
+);
+width = 500;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(500,546,l),
+(500,604,l),
+(0,604,l),
+(0,546,l)
+);
+}
+);
+};
+layerId = m002;
+shapes = (
+{
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(736,541,l),
+(736,609,l),
+(0,609,l),
+(0,541,l)
+);
+}
+);
+width = 736;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (10,0);
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(524,527,l),
+(524,637,l),
+(10,637,l),
+(10,527,l)
+);
+}
+);
+width = 534;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(540,527,l),
+(540,637,l),
+(26,637,l),
+(26,527,l)
+);
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+pos = (16,0);
+ref = H;
+},
+{
+closed = 1;
+nodes = (
+(742,522,l),
+(742,642,l),
+(10,642,l),
+(10,522,l)
+);
+}
+);
+width = 752;
+}
+);
+unicode = 294;
+}

@@ -1,0 +1,76 @@
+{
+glyphname = iogonek;
+kernLeft = KO_j;
+kernRight = KO_idotaccent;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-4,0);
+ref = dotaccentcomb;
+},
+{
+pos = (-72,0);
+ref = ogonekcomb;
+}
+);
+width = 196;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (14,0);
+ref = dotaccentcomb;
+},
+{
+pos = (-54,0);
+ref = ogonekcomb;
+}
+);
+width = 240;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-19,0);
+ref = dotaccentcomb;
+},
+{
+pos = (-42,0);
+ref = ogonekcomb;
+}
+);
+width = 226;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-5,0);
+ref = dotaccentcomb;
+},
+{
+pos = (-37,0);
+ref = ogonekcomb;
+}
+);
+width = 270;
+}
+);
+unicode = 303;
+}

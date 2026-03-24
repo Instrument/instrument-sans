@@ -1,0 +1,59 @@
+{
+glyphname = imacron;
+kernRight = KO_j;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-96,0);
+ref = macroncomb;
+}
+);
+width = 196;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-113,0);
+ref = macroncomb;
+}
+);
+width = 240;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-91,0);
+ref = macroncomb;
+}
+);
+width = 226;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (-109,0);
+ref = macroncomb;
+}
+);
+width = 270;
+}
+);
+unicode = 299;
+}

@@ -1,0 +1,52 @@
+{
+glyphname = bullet;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-31,295);
+ref = period;
+scale = (1.5,1.5);
+}
+);
+width = 258;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (-38,299);
+ref = period;
+scale = (1.5,1.5);
+}
+);
+width = 306;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (-17,252);
+ref = period;
+scale = (1.4,1.4);
+}
+);
+width = 305;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (-24,245);
+ref = period;
+scale = (1.4,1.4);
+}
+);
+width = 351;
+}
+);
+metricLeft = period;
+metricRight = period;
+unicode = 8226;
+}
