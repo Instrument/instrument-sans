@@ -1,0 +1,113 @@
+{
+color = 6;
+glyphname = Ohungarumlaut;
+kernLeft = O;
+kernRight = O;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (72,210);
+ref = hungarumlautcomb;
+}
+);
+width = 500;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (184,210);
+ref = hungarumlautcomb;
+}
+);
+width = 786;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (63,210);
+ref = hungarumlautcomb;
+}
+);
+width = 536;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = O;
+},
+{
+pos = (156,210);
+ref = hungarumlautcomb;
+}
+);
+width = 798;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (198,210);
+ref = hungarumlautcomb;
+}
+);
+width = 798;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (226,210);
+ref = hungarumlautcomb;
+}
+);
+width = 786;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (105,210);
+ref = hungarumlautcomb;
+}
+);
+width = 536;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = O;
+},
+{
+pos = (114,210);
+ref = hungarumlautcomb;
+}
+);
+width = 500;
+}
+);
+unicode = 336;
+}

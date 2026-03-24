@@ -1,0 +1,197 @@
+{
+color = 4;
+glyphname = hyphen;
+kernLeft = hyphen;
+kernRight = hyphen;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (-18,0);
+ref = n;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(300,238,l),
+(300,306,l),
+(64,306,l),
+(64,238,l)
+);
+}
+);
+width = 364;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,234,l),
+(426,310,l),
+(80,310,l),
+(80,234,l)
+);
+}
+);
+width = 506;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(310,212,l),
+(310,332,l),
+(44,332,l),
+(44,212,l)
+);
+}
+);
+width = 354;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,212,l),
+(426,332,l),
+(60,332,l),
+(60,212,l)
+);
+}
+);
+width = 486;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(417,212,l),
+(441,332,l),
+(75,332,l),
+(51,212,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+closed = 1;
+nodes = (
+(417,212,l),
+(441,332,l),
+(75,332,l),
+(51,212,l)
+);
+}
+);
+width = 486;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(422,234,l),
+(437,310,l),
+(91,310,l),
+(76,234,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(422,234,l),
+(437,310,l),
+(91,310,l),
+(76,234,l)
+);
+}
+);
+width = 506;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(301,212,l),
+(325,332,l),
+(59,332,l),
+(35,212,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+closed = 1;
+nodes = (
+(301,212,l),
+(325,332,l),
+(59,332,l),
+(35,212,l)
+);
+}
+);
+width = 354;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(297,238,l),
+(310,306,l),
+(74,306,l),
+(61,238,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(297,238,l),
+(310,306,l),
+(74,306,l),
+(61,238,l)
+);
+}
+);
+width = 364;
+}
+);
+metricRight = "=|";
+unicode = 45;
+userData = {
+KernOnName = hyphen;
+KernOnSpecialSpacing = {
+L = hyphen;
+R = hyphen;
+};
+};
+}

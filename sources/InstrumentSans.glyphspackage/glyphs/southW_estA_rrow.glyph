@@ -1,0 +1,102 @@
+{
+glyphname = southWestArrow;
+layers = (
+{
+layerId = m003;
+shapes = (
+{
+angle = 135;
+pos = (803,261);
+ref = upArrow;
+}
+);
+width = 702;
+},
+{
+layerId = m01;
+shapes = (
+{
+angle = 135;
+pos = (793,279);
+ref = upArrow;
+}
+);
+width = 647;
+},
+{
+layerId = m002;
+shapes = (
+{
+angle = 135;
+pos = (853,331);
+ref = upArrow;
+}
+);
+width = 663;
+},
+{
+layerId = m004;
+shapes = (
+{
+angle = 135;
+pos = (881,286);
+ref = upArrow;
+}
+);
+width = 750;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+angle = 135;
+pos = (881,286);
+ref = upArrow;
+}
+);
+width = 750;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+angle = 135;
+pos = (853,331);
+ref = upArrow;
+}
+);
+width = 663;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+angle = 135;
+pos = (803,261);
+ref = upArrow;
+}
+);
+width = 702;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+angle = 135;
+pos = (793,279);
+ref = upArrow;
+}
+);
+width = 647;
+}
+);
+metricLeft = "=60";
+metricRight = "=60";
+unicode = 8601;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

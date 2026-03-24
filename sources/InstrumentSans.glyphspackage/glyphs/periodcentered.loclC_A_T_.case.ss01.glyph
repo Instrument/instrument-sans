@@ -1,0 +1,86 @@
+{
+color = 0;
+glyphname = periodcentered.loclCAT.case.ss01;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,30);
+ref = periodcentered.loclCAT;
+}
+);
+width = 105;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (0,18);
+ref = periodcentered.loclCAT;
+}
+);
+width = 115;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (0,70);
+ref = periodcentered.loclCAT;
+}
+);
+width = 174;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (0,68);
+ref = periodcentered.loclCAT;
+}
+);
+width = 185;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+pos = (0,68);
+ref = periodcentered.loclCAT;
+}
+);
+width = 185;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+pos = (0,18);
+ref = periodcentered.loclCAT;
+}
+);
+width = 115;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+pos = (0,70);
+ref = periodcentered.loclCAT;
+}
+);
+width = 174;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+pos = (0,30);
+ref = periodcentered.loclCAT;
+}
+);
+width = 105;
+}
+);
+}

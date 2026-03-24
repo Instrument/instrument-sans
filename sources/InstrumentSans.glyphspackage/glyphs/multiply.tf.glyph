@@ -1,0 +1,213 @@
+{
+glyphname = multiply.tf;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (-16,0);
+ref = multiply;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+pos = (-15,0);
+ref = multiply;
+}
+);
+width = 500;
+},
+{
+background = {
+shapes = (
+{
+pos = (34,0);
+ref = multiply;
+}
+);
+};
+layerId = m002;
+shapes = (
+{
+pos = (35,0);
+ref = multiply;
+}
+);
+width = 600;
+},
+{
+background = {
+shapes = (
+{
+pos = (-16,0);
+ref = multiply;
+}
+);
+};
+layerId = m003;
+shapes = (
+{
+pos = (-26,0);
+ref = multiply;
+}
+);
+width = 500;
+},
+{
+background = {
+shapes = (
+{
+pos = (24,0);
+ref = multiply;
+}
+);
+};
+layerId = m004;
+shapes = (
+{
+pos = (24,0);
+ref = multiply;
+}
+);
+width = 600;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(533,223,l),
+(210,600,l),
+(114,521,l),
+(437,144,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(592,521,l),
+(528,600,l),
+(55,223,l),
+(119,144,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+pos = (25,0);
+ref = multiply;
+}
+);
+width = 600;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(512,221,l),
+(190,570,l),
+(133,522,l),
+(456,173,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(572,522,l),
+(535,570,l),
+(73,221,l),
+(111,173,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+pos = (35,0);
+ref = multiply;
+}
+);
+width = 600;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(443,218,l),
+(184,595,l),
+(104,526,l),
+(363,149,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(504,526,l),
+(452,595,l),
+(43,218,l),
+(95,149,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+pos = (-26,0);
+ref = multiply;
+}
+);
+width = 500;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(433,220,l),
+(163,564,l),
+(114,523,l),
+(384,179,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(494,523,l),
+(461,564,l),
+(53,220,l),
+(86,179,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+pos = (-15,0);
+ref = multiply;
+}
+);
+width = 500;
+}
+);
+metricRight = "=|";
+metricWidth = plus.tf;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

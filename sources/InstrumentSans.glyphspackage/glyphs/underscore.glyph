@@ -1,0 +1,96 @@
+{
+glyphname = underscore;
+kernLeft = underscore;
+kernRight = underscore;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-64,-353);
+ref = endash;
+}
+);
+width = 316;
+},
+{
+layerId = m002;
+shapes = (
+{
+pos = (-80,-356);
+ref = endash;
+}
+);
+width = 426;
+},
+{
+layerId = m003;
+shapes = (
+{
+pos = (-44,-376);
+ref = endash;
+}
+);
+width = 366;
+},
+{
+layerId = m004;
+shapes = (
+{
+pos = (-60,-387);
+ref = endash;
+}
+);
+width = 486;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+pos = (-137,-387);
+ref = endash;
+}
+);
+width = 486;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+pos = (-151,-356);
+ref = endash;
+}
+);
+width = 427;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+pos = (-119,-376);
+ref = endash;
+}
+);
+width = 367;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+pos = (-134,-353);
+ref = endash;
+}
+);
+width = 317;
+}
+);
+metricLeft = "=0";
+metricRight = "=0";
+unicode = 95;
+userData = {
+KernOnSpecialSpacing = {
+L = underscore;
+R = underscore;
+};
+};
+}

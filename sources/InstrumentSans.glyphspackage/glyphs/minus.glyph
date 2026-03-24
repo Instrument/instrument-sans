@@ -1,0 +1,212 @@
+{
+color = 4;
+glyphname = minus;
+kernLeft = plus;
+kernRight = plus;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(461,354,ls),
+(467,354,o),
+(471,358,o),
+(471,364,cs),
+(471,378,ls),
+(471,384,o),
+(467,388,o),
+(461,388,cs),
+(70,388,ls),
+(64,388,o),
+(60,384,o),
+(60,378,cs),
+(60,364,ls),
+(60,358,o),
+(64,354,o),
+(70,354,cs)
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(471,342,l),
+(471,400,l),
+(60,400,l),
+(60,342,l)
+);
+}
+);
+width = 531;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(471,337,l),
+(471,405,l),
+(60,405,l),
+(60,337,l)
+);
+}
+);
+width = 531;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(501,322,l),
+(501,420,l),
+(50,420,l),
+(50,322,l)
+);
+}
+);
+width = 551;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(501,317,l),
+(501,425,l),
+(50,425,l),
+(50,317,l)
+);
+}
+);
+width = 551;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(513,317,l),
+(535,425,l),
+(84,425,l),
+(62,317,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+closed = 1;
+nodes = (
+(513,317,l),
+(535,425,l),
+(84,425,l),
+(62,317,l)
+);
+}
+);
+width = 551;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(487,337,l),
+(501,405,l),
+(90,405,l),
+(76,337,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(487,337,l),
+(501,405,l),
+(90,405,l),
+(76,337,l)
+);
+}
+);
+width = 531;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(514,322,l),
+(534,420,l),
+(83,420,l),
+(63,322,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+closed = 1;
+nodes = (
+(514,322,l),
+(534,420,l),
+(83,420,l),
+(63,322,l)
+);
+}
+);
+width = 551;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(488,342,l),
+(500,400,l),
+(89,400,l),
+(77,342,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(488,342,l),
+(500,400,l),
+(89,400,l),
+(77,342,l)
+);
+}
+);
+width = 531;
+}
+);
+unicode = 8722;
+userData = {
+KernOnSpecialSpacing = {
+L = math;
+R = math;
+};
+};
+}

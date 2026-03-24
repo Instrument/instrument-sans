@@ -1,0 +1,45 @@
+{
+color = 4;
+glyphname = space;
+layers = (
+{
+layerId = m01;
+width = 150;
+},
+{
+layerId = m002;
+width = 200;
+},
+{
+layerId = m003;
+width = 140;
+},
+{
+layerId = m004;
+width = 190;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+width = 190;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+width = 200;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+width = 140;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+width = 150;
+}
+);
+unicode = 32;
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

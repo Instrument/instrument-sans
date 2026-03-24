@@ -1,0 +1,209 @@
+{
+color = 4;
+glyphname = minus.tf;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(461,354,ls),
+(467,354,o),
+(471,358,o),
+(471,364,cs),
+(471,378,ls),
+(471,384,o),
+(467,388,o),
+(461,388,cs),
+(70,388,ls),
+(64,388,o),
+(60,384,o),
+(60,378,cs),
+(60,364,ls),
+(60,358,o),
+(64,354,o),
+(70,354,cs)
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(440,342,l),
+(440,400,l),
+(60,400,l),
+(60,342,l)
+);
+}
+);
+width = 500;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(523,337,l),
+(523,405,l),
+(77,405,l),
+(77,337,l)
+);
+}
+);
+width = 600;
+},
+{
+layerId = m003;
+shapes = (
+{
+closed = 1;
+nodes = (
+(450,322,l),
+(450,420,l),
+(50,420,l),
+(50,322,l)
+);
+}
+);
+width = 500;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(538,317,l),
+(538,425,l),
+(62,425,l),
+(62,317,l)
+);
+}
+);
+width = 600;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(550,317,l),
+(572,425,l),
+(96,425,l),
+(74,317,l)
+);
+}
+);
+};
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+closed = 1;
+nodes = (
+(550,317,l),
+(572,425,l),
+(96,425,l),
+(74,317,l)
+);
+}
+);
+width = 600;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(539,337,l),
+(553,405,l),
+(107,405,l),
+(93,337,l)
+);
+}
+);
+};
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(539,337,l),
+(553,405,l),
+(107,405,l),
+(93,337,l)
+);
+}
+);
+width = 600;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(463,322,l),
+(483,420,l),
+(83,420,l),
+(63,322,l)
+);
+}
+);
+};
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+closed = 1;
+nodes = (
+(463,322,l),
+(483,420,l),
+(83,420,l),
+(63,322,l)
+);
+}
+);
+width = 500;
+},
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(457,342,l),
+(469,400,l),
+(89,400,l),
+(77,342,l)
+);
+}
+);
+};
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(457,342,l),
+(469,400,l),
+(89,400,l),
+(77,342,l)
+);
+}
+);
+width = 500;
+}
+);
+userData = {
+KernOnSpecialSpacing = {
+L = NoKerning;
+R = NoKerning;
+};
+};
+}

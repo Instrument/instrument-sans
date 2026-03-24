@@ -1,0 +1,112 @@
+{
+color = 6;
+glyphname = wdieresis.ss01;
+kernLeft = w;
+kernRight = w;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (98,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 605;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (153,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 767;
+},
+{
+layerId = m003;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (94,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 668;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (148,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 816;
+},
+{
+layerId = "0487E5C1-8DA3-4333-9C68-0D76020A1CC9";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (148,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 816;
+},
+{
+layerId = "856735C7-147B-4E0C-A991-4CB7D59729E3";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (153,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 767;
+},
+{
+layerId = "EB9C380C-A6EA-41AF-BE25-DE66331625CD";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (94,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 668;
+},
+{
+layerId = "9386FD31-35A8-48C4-B622-E5C85F2BA04D";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (98,0);
+ref = dieresiscomb.ss01;
+}
+);
+width = 605;
+}
+);
+}
